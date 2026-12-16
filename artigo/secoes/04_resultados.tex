@@ -23,7 +23,7 @@ Os componentes \emph{extras} são poucos e explicáveis. O Syft e os modos insta
 (\texttt{pedidos-api@1.0.0}). Os modos instalados também incluem \texttt{transport@0.0.1}, que é um
 \texttt{package.json} de teste distribuído dentro do pacote \texttt{pino}
 (\texttt{pino/test/fixtures/transport}) e não uma dependência real. Esse é o mesmo tipo de ruído de catalogação
-descrito por Rabbi et al.~\cite{Rabbi2024npm}. O Syft em S4 lista ainda dezenas de \emph{actions} do GitHub
+descrito por Rabbi et al.~\cite{Rabbi2024npm}. No modo padrão em S4, o Syft lista ainda 19 \emph{actions} do GitHub (e nenhum pacote npm),
 encontradas em pastas \texttt{.github/} publicadas dentro de pacotes npm, componentes que não fazem parte do software
 em execução. \textbf{H1 é aceita}: com lockfile a cobertura é de 100\% ($\geq 95\%$), e sem lockfile ela cai a zero
 no modo padrão.
@@ -89,8 +89,7 @@ do tempo.
 \subsection{Discussão e recomendações}
 
 O risco principal revelado não é um scanner errar uma versão, mas o \textbf{ponto cego silencioso}. Em 54 das 108
-configurações, o pipeline produziu um relatório ``limpo'' para um projeto com uma vulnerabilidade crítica e duas
-altas, sem emitir nenhum erro. Só o OSV-Scanner sinaliza ``\emph{no package sources found}'' (código de saída 128),
+configurações, o pipeline produziu um relatório ``limpo'' para um projeto com uma vulnerabilidade crítica, quatro altas e quatro moderadas, sem emitir nenhum erro. Só o OSV-Scanner sinaliza ``\emph{no package sources found}'' (código de saída 128),
 e mesmo ele aceita sem reclamar um SBOM que contém apenas o próprio projeto. Daí derivam três recomendações práticas:
 (i) \emph{versionar o lockfile} e gerar o SBOM a partir dele no CI; (ii) para artefatos de deploy sem lockfile, usar
 explicitamente o modo de artefato instalado (\texttt{trivy rootfs} ou \texttt{syft} com catalogadores de imagem);

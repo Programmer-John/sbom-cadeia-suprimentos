@@ -74,7 +74,7 @@ assinatura e atestação de SBOM (Sigstore, SLSA).
 
 ## Entregáveis
 
-Proposta (este documento), fichamentos e tabela comparativa (`docs/fichamentos/`), referências
+Proposta (este documento), fichamentos e tabela comparativa (`docs/02_fichamentos_e_tabela.md`), referências
 (`references/`), metodologia e modelo de ameaça (`docs/03_metodologia.md`), ambiente e scripts
 (`docs/04_ambiente.md`, `scripts/`), PoC (`poc/run_experiment.py`), dados e figuras (`data/`,
 `results/`) e artigo SBC (`artigo/`).

@@ -1,8 +1,8 @@
 titulo	etiquetas	sprint	responsavel	descricao
 Definir tema, problema e escopo da proposta	pesquisa,escrita	sprint-1	João Guilherme	Escrever docs/01_proposta.md com tema, problema, objetivos, escopo e riscos.
 Selecionar 5 artigos (2024-2026) com DOI	pesquisa	sprint-1	Vinícius Mendes	Buscar no Scholar/Crossref artigos sobre geração de SBOM e detecção de vulnerabilidades; registrar DOIs.
-Fichar os 5 artigos	pesquisa,escrita	sprint-1	João Guilherme	Preencher docs/fichamentos/ (problema, método, resultados, limitações).
-Montar tabela comparativa dos artigos	pesquisa,escrita	sprint-1	Vinícius Mendes	docs/02_tabela_comparativa.md.
+Fichar os 5 artigos	pesquisa,escrita	sprint-1	João Guilherme	Preencher docs/02_fichamentos_e_tabela.md (problema, método, resultados, limitações).
+Montar tabela comparativa dos artigos	pesquisa,escrita	sprint-1	Vinícius Mendes	docs/02_fichamentos_e_tabela.md (seção Tabela comparativa).
 Referências em BibTeX e ABNT/SBC	escrita	sprint-1	Vinícius Mendes	references/referencias.bib e references/referencias_abnt.md.
 Definir lacuna, perguntas de pesquisa e hipóteses	pesquisa,escrita	sprint-2	Vinícius Mendes	Seção inicial de docs/03_metodologia.md.
 Escrever metodologia, métricas e critérios de sucesso	pesquisa,escrita	sprint-2	Vinícius Mendes	Procedimento, métricas, critérios de sucesso e modelo de ameaça.

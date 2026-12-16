@@ -54,7 +54,8 @@ confiável e quanto ele custa.
    GHSA pelos aliases. Achados sem GHSA conhecido mantêm o próprio ID e são revisados à mão em
    `data/processed/divergencias.csv`.
 7. **Repetições:** cada geração e cada varredura roda **3 vezes**; reportamos a mediana do tempo.
-   Os conjuntos de achados são deterministas para um snapshot fixo das bases.
+   Os achados são gravados na última repetição; uma execução preliminar independente produziu os mesmos
+   conjuntos de achados em S1 e S2.
 
 ## Métricas
 
