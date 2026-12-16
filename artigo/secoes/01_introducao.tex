@@ -1,0 +1,38 @@
+\section{Introdução}
+\label{sec:introducao}
+
+Uma aplicação moderna é, em grande parte, montada a partir de componentes de terceiros. No ecossistema npm, uma
+API com uma dúzia de dependências declaradas instala facilmente mais de uma centena de pacotes transitivos. Cada um
+deles é um elo da \emph{cadeia de suprimentos de software}, e incidentes como o comprometimento do SolarWinds Orion e
+a exploração em massa do Log4Shell mostraram que um único elo fraco basta para comprometer milhares de organizações.
+
+Como resposta, o \emph{Software Bill of Materials} (SBOM), um inventário legível por máquina dos componentes de um
+software, passou de recomendação a exigência. A Ordem Executiva 14028 dos EUA levou aos elementos mínimos definidos
+pela NTIA~\cite{NTIA2021}, e os dois formatos dominantes foram padronizados: CycloneDX (ECMA-424)~\cite{CycloneDX} e
+SPDX (ISO/IEC~5962)~\cite{SPDX}. Na prática, o SBOM raramente é escrito à mão. Ele é gerado por ferramentas como
+Syft~\cite{Syft} e Trivy~\cite{Trivy} e consumido por scanners como Grype~\cite{Grype}, Trivy e
+OSV-Scanner~\cite{OSVScanner}, que cruzam os componentes com bases de vulnerabilidades conhecidas.
+
+Esse pipeline só é útil se o SBOM for completo. Estudos recentes mostram que geradores diferentes produzem SBOMs
+diferentes para o mesmo software~\cite{Rabbi2024npm,Yu2024Correctness} e que essa variação muda as vulnerabilidades
+reportadas~\cite{ODonoghue2024Impacts,Benedetti2025Python}. Mostram também que, mesmo com o SBOM fixo, os scanners
+discordam entre si~\cite{Nemoto2026Variability}. Esses trabalhos, porém, medem a \emph{discordância} entre ferramentas
+em corpora grandes, quase sempre sem uma verdade de referência. Ainda falta uma resposta prática para quem mantém um
+projeto pequeno: \emph{a partir de qual artefato} (repositório com lockfile, ambiente instalado ou artefato de deploy),
+\emph{com qual modo de catalogação} e \emph{a que custo de tempo} o SBOM de fato revela as vulnerabilidades existentes?
+
+Este trabalho responde a essa pergunta com um experimento controlado e reprodutível. Construímos uma API Node.js
+com 15 dependências diretas (113 pacotes no total), três delas em versões sabidamente vulneráveis, o que resulta em
+nove vulnerabilidades conhecidas. Avaliamos quatro cenários de artefato, dois geradores em dois modos de catalogação,
+dois formatos e três scanners, totalizando 108 configurações, e respondemos a três perguntas de pesquisa:
+\textbf{PP1}: quão completos são os SBOMs em cada artefato? \textbf{PP2}: como a detecção de vulnerabilidades varia
+entre a varredura direta e a varredura via SBOM? \textbf{PP3}: qual é o tempo extra do pipeline baseado em SBOM?
+
+As contribuições são: (i) evidência de que, com um lockfile presente, as ferramentas convergem e detectam todas as
+vulnerabilidades plantadas, com tempo extra pequeno; (ii) a identificação de \emph{pontos cegos silenciosos}, em que
+SBOMs vazios produzem relatórios ``sem vulnerabilidades'' quando o artefato não tem lockfile ou quando o modo de
+catalogação não corresponde ao artefato; e (iii) um pacote de reprodução aberto que roda com um único comando.
+
+O restante do artigo está organizado assim: a Seção~\ref{sec:relacionados} discute os trabalhos relacionados; a
+Seção~\ref{sec:metodologia} descreve a metodologia; a Seção~\ref{sec:resultados} apresenta e discute os resultados e
+as ameaças à validade; e a Seção~\ref{sec:conclusao} conclui.

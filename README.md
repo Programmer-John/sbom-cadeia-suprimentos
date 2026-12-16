@@ -14,7 +14,7 @@ artefato: repositório com lockfile, ambiente instalado, repositório sem lockfi
 | Paulo Cardoso | Dev | Execução dos scanners, métricas, tabelas e gráficos |
 | Jefferson Alves | Dev | Código, SBOMs (Syft/Trivy), scripts e reprodutibilidade |
 | Vinícius Mendes | Dev | Metodologia, ameaças à validade, referências e DOIs |
-| Sávio | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
+| Sávio Vinícius | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
 
 ## Executar (um comando)
 
@@ -34,8 +34,17 @@ PoC (108 configurações × 3 repetições) e gera figuras e tabelas. Para rodar
 
 ## Principais resultados
 
-Veja [`results/resumo.md`](results/resumo.md), as figuras em [`results/figures/`](results/figures/) e o artigo em
-[`artigo/`](artigo/).
+| Pergunta | Resultado |
+|---|---|
+| **PP1** Completude do SBOM | Com lockfile (S1/S2), Syft e Trivy cobrem **111/111** pacotes. Sem lockfile, o modo padrão gera um SBOM **vazio** (S3, S4); só o modo "instalado" (`syft` com catalogadores de imagem, `trivy rootfs`) recupera o `node_modules` (S4). |
+| **PP2** Detecção | Com SBOM completo, Grype, Trivy e OSV-Scanner acham **9/9** vulnerabilidades plantadas. Com SBOM vazio, **0/9 sem nenhum erro** (54 de 108 configurações). Único FP: `NSWG-ECO-516` (Trivy), duplicata do CVE-2020-8203. |
+| **PP3** Tempo extra | Pipeline via SBOM: **+0,1 s** (SBOM do Trivy) a **+1,4 s** (SBOM do Syft). OSV-Scanner é o scanner mais lento (cerca de 11,5 s, carga da base offline). |
+| Formatos | CycloneDX e SPDX deram resultados **idênticos** em todos os casos. |
+
+Mais detalhes em [`results/resumo.md`](results/resumo.md), nas figuras de [`results/figures/`](results/figures/) e no
+artigo ([`artigo/`](artigo/)).
+
+![Detecção por configuração](results/figures/fig_revocacao.png)
 
 ## Onde está cada entrega (itens 1 a 8)
 
@@ -51,6 +60,7 @@ Veja [`results/resumo.md`](results/resumo.md), as figuras em [`results/figures/`
 | 7 | Análise, discussão e ameaças à validade | [`artigo/secoes/04_resultados.tex`](artigo/secoes/04_resultados.tex) |
 | 8 | Artigo completo no modelo SBC | [`artigo/main.tex`](artigo/main.tex) |
 | — | Checklist final | [`docs/05_checklist.md`](docs/05_checklist.md) |
+| — | Roteiro dos vídeos de cada integrante | [`docs/06_roteiro_videos.md`](docs/06_roteiro_videos.md) |
 
 ## Estrutura
 
@@ -60,7 +70,7 @@ poc/          prova de conceito
 scripts/      setup_tools.py, build_ground_truth.py, make_figures.py, make_architecture.py, github/
 data/         ground_truth/, raw/ (SBOMs e saídas brutas), processed/ (métricas CSV)
 results/      figuras e resumo
-artigo/       LaTeX no modelo SBC (compile no Overleaf ou com latexmk)
+artigo/       LaTeX no modelo SBC, autocontido (envie a pasta ao Overleaf, ou: latexmk -pdf main.tex)
 docs/         documentos de cada etapa
 references/   referências
 ```

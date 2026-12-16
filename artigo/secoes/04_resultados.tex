@@ -1,0 +1,116 @@
+\section{Resultados e Discussão}
+\label{sec:resultados}
+
+Os dados brutos (SBOMs e saídas JSON), as métricas e o log de execução estão em \texttt{data/} e \texttt{logs/}
+no repositório. Um primeiro resultado vale para todas as perguntas: \textbf{CycloneDX e SPDX produziram exatamente os
+mesmos componentes e os mesmos achados} em todas as 48 combinações de cenário, gerador e scanner em que os dois
+formatos podem ser comparados. Por isso, as figuras mostram apenas CycloneDX. Esse resultado está de acordo com o
+efeito pequeno de formato relatado por O'Donoghue et al.~\cite{ODonoghue2024Impacts}.
+
+\subsection{PP1 -- Completude dos SBOMs}
+
+A Figura~\ref{fig:cobertura} mostra a cobertura de componentes. A completude do SBOM depende muito mais da
+\emph{combinação entre artefato e modo de catalogação} do que da ferramenta. Nos modos padrão (\texttt{syft dir:}
+e \texttt{trivy fs}), Syft e Trivy cobrem 100\% dos 111 pacotes sempre que existe um lockfile (S1 e S2). Sem
+lockfile, eles entregam um SBOM \textbf{vazio}: tanto quando só existe o \texttt{package.json} (S3), mesmo com versões
+exatas, quanto quando os pacotes estão instalados em \texttt{node\_modules} (S4). Os modos ``artefato instalado''
+(\texttt{syft-img} e \texttt{trivy rootfs}) têm o comportamento oposto: ignoram o lockfile (0/111 em S1) e recuperam
+os 111 pacotes a partir de \texttt{node\_modules} (S2 e S4). Nenhuma configuração recupera componentes em S3, o que
+confirma, num cenário controlado, a observação de Yu et al.~\cite{Yu2024Correctness} de que o \texttt{package.json}
+isolado não é lido.
+
+Os componentes \emph{extras} são poucos e explicáveis. O Syft e os modos instalados incluem o próprio projeto
+(\texttt{pedidos-api@1.0.0}). Os modos instalados também incluem \texttt{transport@0.0.1}, que é um
+\texttt{package.json} de teste distribuído dentro do pacote \texttt{pino}
+(\texttt{pino/test/fixtures/transport}) e não uma dependência real. Esse é o mesmo tipo de ruído de catalogação
+descrito por Rabbi et al.~\cite{Rabbi2024npm}. No modo padrão em S4, o Syft lista ainda 19 \emph{actions} do GitHub (e nenhum pacote npm),
+encontradas em pastas \texttt{.github/} publicadas dentro de pacotes npm, componentes que não fazem parte do software
+em execução. \textbf{H1 é aceita}: com lockfile a cobertura é de 100\% ($\geq 95\%$), e sem lockfile ela cai a zero
+no modo padrão.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.68\textwidth]{fig_cobertura.pdf}
+\caption{Componentes do lockfile recuperados em cada SBOM (CycloneDX; SPDX é idêntico).}
+\label{fig:cobertura}
+\end{figure}
+
+\subsection{PP2 -- Detecção de vulnerabilidades}
+
+A Figura~\ref{fig:revocacao} mostra quantas das nove vulnerabilidades plantadas cada configuração detecta. O padrão
+é binário e acompanha a Figura~\ref{fig:cobertura}: \textbf{sempre que o SBOM está completo, os três scanners
+detectam 9/9} (revocação 1,0), seja na varredura direta ou via SBOM de qualquer gerador. \textbf{Sempre que o SBOM
+está vazio, os três reportam 0/9} e terminam sem erro. Não houve nenhum falso negativo parcial. Num projeto npm
+pequeno e com dados de vulnerabilidade contemporâneos, a variação \emph{entre scanners} é desprezível diante da
+variação causada pelo \emph{artefato}. Isso contrasta com a grande discordância relatada em contêineres e
+Python~\cite{ODonoghue2024Impacts,Benedetti2025Python,Nemoto2026Variability}. Uma explicação plausível é que as três
+bases convergem no GitHub Advisory Database para npm, e que lockfiles npm trazem nome e versão exatos de cada pacote.
+Em imagens, ao contrário, há pacotes de sistema e binários sem metadados.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.6\textwidth]{fig_revocacao.pdf}
+\caption{Vulnerabilidades plantadas detectadas (de 9) por scanner, entrada e cenário. Células claras com 0/9 são
+pontos cegos silenciosos: o scanner termina sem erro e relata ``nenhuma vulnerabilidade''.}
+\label{fig:revocacao}
+\end{figure}
+
+A única diferença entre scanners está nos falsos positivos. O Trivy reportou, em todas as configurações em que
+encontrou o lodash, um décimo achado: \texttt{NSWG-ECO-516}, um advisory do Node.js Security Working Group para
+\texttt{lodash} $<$4.17.19, sem alias GHSA ou CVE. Ele descreve o mesmo defeito corrigido em 4.17.19 que o
+CVE-2020-8203, já contado. Pelo critério estrito, é um FP (precisão de 0,90 para o Trivy e de 1,00 para Grype e
+OSV-Scanner). Na prática, é uma \emph{duplicata por fragmentação de identificadores}, o mesmo problema de IDs
+relatado por Benedetti et al.~\cite{Benedetti2025Python}. Ela infla a contagem e dificulta a triagem, mas não esconde
+risco. \textbf{H2 é aceita}: com SBOM completo a revocação foi 1,0 para os três scanners, e as diferenças restantes
+se limitam a esse FP.
+
+\subsection{PP3 -- Tempo extra do pipeline}
+
+A Figura~\ref{fig:tempo} decompõe o tempo de cada configuração em S2, onde todos os geradores produzem SBOMs
+completos. A varredura domina o custo e depende do scanner. O Trivy é o mais rápido (0,1--0,2\,s), o Grype leva
+cerca de 2,7--3,0\,s e o OSV-Scanner cerca de 11,5\,s, quase todo gasto carregando a base offline de npm
+(cerca de 225\,MB). A geração do SBOM custa cerca de 1,5\,s com o Syft e cerca de 0,2\,s com o Trivy. Assim, o
+\textbf{tempo extra} do pipeline via SBOM ficou entre $-0{,}15$ e $+0{,}42$\,s com SBOMs do Trivy (valores negativos
+são ruído de medição) e entre $+1{,}2$ e $+1{,}4$\,s com SBOMs do Syft. Em S1, os valores são menores (até 1,0\,s).
+Em S4, o maior tempo extra entre Grype e Trivy foi de 2,1\,s (Syft no modo padrão, que gera um SBOM vazio). Para o
+OSV-Scanner em S3 e S4, a métrica deixa de ser comparável: sem fontes de pacote, a varredura direta termina em
+0,1\,s sem carregar a base. \textbf{H3 é aceita para os cenários com lockfile} (tempo extra $<2$\,s em S1 e S2). O
+custo do SBOM é pequeno diante do custo da varredura, e o SBOM pode ser reutilizado por vários scanners e ao longo
+do tempo.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig_tempo.pdf}
+\caption{Tempo total (mediana de 3 execuções) em S2: geração do SBOM (laranja) + varredura (azul). A linha
+``direto'' é a varredura sem SBOM.}
+\label{fig:tempo}
+\end{figure}
+
+\subsection{Discussão e recomendações}
+
+O risco principal revelado não é um scanner errar uma versão, mas o \textbf{ponto cego silencioso}. Em 54 das 108
+configurações, o pipeline produziu um relatório ``limpo'' para um projeto com uma vulnerabilidade crítica, quatro altas e quatro moderadas, sem emitir nenhum erro. Só o OSV-Scanner sinaliza ``\emph{no package sources found}'' (código de saída 128),
+e mesmo ele aceita sem reclamar um SBOM que contém apenas o próprio projeto. Daí derivam três recomendações práticas:
+(i) \emph{versionar o lockfile} e gerar o SBOM a partir dele no CI; (ii) para artefatos de deploy sem lockfile, usar
+explicitamente o modo de artefato instalado (\texttt{trivy rootfs} ou \texttt{syft} com catalogadores de imagem);
+(iii) \emph{validar o SBOM antes de confiar no relatório}, por exemplo falhando o pipeline quando o número de
+componentes é zero ou diverge do lockfile. Feito isso, a escolha do scanner pesa pouco no npm, e o Trivy oferece o
+menor custo.
+
+\subsection{Ameaças à validade}
+
+\textbf{Validade externa.} O estudo usa uma única aplicação npm pequena (111 pacotes) e vulnerabilidades em
+dependências diretas. Ecossistemas com metadados menos precisos (PyPI, imagens de contêiner) ou vulnerabilidades
+apenas transitivas podem mostrar mais divergência, como indicam os trabalhos relacionados. O resultado deve ser lido
+como um limite inferior da variação e não como a regra geral.
+\textbf{Validade de construto.} A verdade de referência de vulnerabilidades vem do \texttt{npm audit} (GHSA), a
+mesma família de dados usada pelas três ferramentas. Vulnerabilidades ausentes do GHSA não seriam contadas como FN.
+Mitigamos com conferência manual das faixas afetadas e revisão de cada divergência, e documentamos o caso
+\texttt{NSWG-ECO-516}. A classificação desse achado como FP depende do critério adotado.
+\textbf{Validade interna.} As bases foram congeladas e datadas (16/12/2026) e as versões das ferramentas, fixadas.
+Outra data pode alterar os achados. Durante o desenvolvimento, identificamos que o OSV-Scanner respeita o
+\texttt{.gitignore} por padrão e que a pasta de trabalho estava ignorada. A opção \texttt{-{}-no-ignore} foi adicionada
+e o experimento foi refeito do zero. Os tempos vêm de uma única máquina Windows, com três repetições. Variações
+abaixo de cerca de 0,2\,s estão dentro do ruído observado.
+\textbf{Confiabilidade.} Todo o experimento é reproduzível com um único comando, e uma execução preliminar
+independente produziu os mesmos conjuntos de achados para S1 e S2.

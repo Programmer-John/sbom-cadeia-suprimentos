@@ -1,8 +1,8 @@
 titulo	etiquetas	sprint	responsavel	descricao
 Definir tema, problema e escopo da proposta	pesquisa,escrita	sprint-1	João Guilherme	Escrever docs/01_proposta.md com tema, problema, objetivos, escopo e riscos.
 Selecionar 5 artigos (2024-2026) com DOI	pesquisa	sprint-1	Vinícius Mendes	Buscar no Scholar/Crossref artigos sobre geração de SBOM e detecção de vulnerabilidades; registrar DOIs.
-Fichar os 5 artigos	pesquisa,escrita	sprint-1	João Guilherme	Preencher docs/fichamentos/ (problema, método, resultados, limitações).
-Montar tabela comparativa dos artigos	pesquisa,escrita	sprint-1	Vinícius Mendes	docs/02_tabela_comparativa.md.
+Fichar os 5 artigos	pesquisa,escrita	sprint-1	João Guilherme	Preencher docs/02_fichamentos_e_tabela.md (problema, método, resultados, limitações).
+Montar tabela comparativa dos artigos	pesquisa,escrita	sprint-1	Vinícius Mendes	docs/02_fichamentos_e_tabela.md (seção Tabela comparativa).
 Referências em BibTeX e ABNT/SBC	escrita	sprint-1	Vinícius Mendes	references/referencias.bib e references/referencias_abnt.md.
 Definir lacuna, perguntas de pesquisa e hipóteses	pesquisa,escrita	sprint-2	Vinícius Mendes	Seção inicial de docs/03_metodologia.md.
 Escrever metodologia, métricas e critérios de sucesso	pesquisa,escrita	sprint-2	Vinícius Mendes	Procedimento, métricas, critérios de sucesso e modelo de ameaça.
@@ -15,9 +15,9 @@ Implementar PoC de geração de SBOM (Syft/Trivy, CycloneDX/SPDX)	código	sprint
 Executar Grype, Trivy e OSV-Scanner (direto e via SBOM)	código	sprint-3	Paulo Cardoso	poc/run_experiment.py etapa 2b; logs em logs/.
 Adicionar cenários S3 (sem lockfile) e S4 (node_modules sem lock)	código,pesquisa	sprint-3	Paulo Cardoso	Segunda comparação: efeito do tipo de artefato.
 Gerar primeiras tabelas e gráficos	código	sprint-3	Paulo Cardoso	scripts/make_figures.py.
-Esboço da seção de resultados	escrita	sprint-3	Sávio	artigo/secoes/04_resultados.tex.
-Análise final, discussão e ameaças à validade	pesquisa,escrita	sprint-4	Sávio	Resultados, discussão e ameaças no artigo.
+Esboço da seção de resultados	escrita	sprint-3	Sávio Vinícius	artigo/secoes/04_resultados.tex.
+Análise final, discussão e ameaças à validade	pesquisa,escrita	sprint-4	Sávio Vinícius	Resultados, discussão e ameaças no artigo.
 Introdução e trabalhos relacionados no modelo SBC	escrita	sprint-4	João Guilherme	artigo/secoes/01 e 02.
 Conferir DOIs e revisar referências	escrita	sprint-4	Vinícius Mendes	references/verificacao_doi.md.
 Revisão cruzada, resumo/abstract (<=10 linhas) e limite de páginas	escrita	sprint-4	João Guilherme	Compilar no Overleaf e conferir o checklist.
-Pull Request para o Product Owner e tag v1.0	código	sprint-4	Sávio	PR da branch entrega-final para main; tags sprint-1..4, v1.0-rc e v1.0.
+Pull Request para o Product Owner e tag v1.0	código	sprint-4	Sávio Vinícius	PR da branch entrega-final para main; tags sprint-1..4, v1.0-rc e v1.0.

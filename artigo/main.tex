@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage[hidelinks]{hyperref}
+\usepackage{booktabs}
+
+\graphicspath{{figuras/}}
+
+\sloppy
+
+\title{O SBOM enxerga o que está instalado? Geradores e scanners\\
+de vulnerabilidades em diferentes artefatos de um projeto Node.js}
+
+\author{João Guilherme, Paulo Cardoso, Jefferson Alves,\\
+Vinícius Mendes, Sávio Vinícius}
+
+\address{Bacharelado em Ciência da Computação\\
+Universidade Federal do Agreste de Pernambuco (UFAPE) -- Garanhuns -- PE -- Brasil
+  \email{\{joao.fariassilva, paulo.silvacardoso, vinicius.mendescarvalho,}\\[-8mm]
+  \email{savio.batista\}@ufape.edu.br, salves.jefferson@gmail.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\input{secoes/00_resumo}
+
+\input{secoes/01_introducao}
+\input{secoes/02_trabalhos_relacionados}
+\input{secoes/03_metodologia}
+\input{secoes/04_resultados}
+\input{secoes/05_conclusao}
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}

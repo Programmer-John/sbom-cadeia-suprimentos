@@ -1,0 +1,26 @@
+\section{Conclusão}
+\label{sec:conclusao}
+
+Este trabalho avaliou, de forma controlada e reprodutível, o pipeline ``gerar SBOM $\rightarrow$ varrer
+vulnerabilidades'' em uma aplicação Node.js com nove vulnerabilidades conhecidas. Foram 108 configurações:
+quatro tipos de artefato, Syft e Trivy em dois modos de catalogação, CycloneDX e SPDX, e Grype, Trivy e OSV-Scanner.
+As respostas às perguntas de pesquisa são diretas. Com um lockfile presente, os dois geradores cobriram 100\% dos
+componentes (PP1) e os três scanners detectaram as nove vulnerabilidades (PP2), com um único falso positivo do Trivy,
+causado por fragmentação de identificadores. O pipeline baseado em SBOM custou no máximo cerca de 1,4\,s a mais que a
+varredura direta (PP3). O formato do SBOM não influenciou nenhum resultado.
+
+A principal contribuição é mostrar onde o pipeline falha: \textbf{no artefato, não no scanner}. Sem lockfile, ou
+com um modo de catalogação inadequado ao artefato, os geradores produziram SBOMs vazios, e todos os scanners
+relataram ``nenhuma vulnerabilidade'' sem erro. Isso ocorreu em metade das configurações, num projeto com uma
+vulnerabilidade crítica. Para equipes que adotam SBOM, recomendamos versionar o lockfile, escolher o modo de
+catalogação de acordo com o artefato e validar a contagem de componentes antes de confiar no relatório.
+
+Como trabalhos futuros, pretendemos (i) repetir o experimento em mais projetos npm e em outros ecossistemas
+(PyPI e imagens de contêiner); (ii) incluir vulnerabilidades apenas transitivas e pacotes maliciosos; (iii) avaliar
+um passo automático de validação do SBOM no CI; e (iv) incorporar análise de alcançabilidade e VEX para reduzir o
+ruído da triagem.
+
+\section*{Disponibilidade}
+
+Código, dados brutos, logs e instruções de reprodução:
+\url{https://github.com/Programmer-John/sbom-cadeia-suprimentos} (tag \texttt{v1.0}).
