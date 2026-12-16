@@ -1,0 +1,29 @@
+{
+  "name": "pedidos-api",
+  "version": "1.0.0",
+  "description": "Aplicação-alvo do experimento: API mínima de pedidos com 15 dependências diretas, 3 delas em versões sabidamente vulneráveis (lodash, minimist, jsonwebtoken).",
+  "main": "src/index.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/selftest.js"
+  },
+  "dependencies": {
+    "commander": "12.1.0",
+    "cors": "2.8.5",
+    "dayjs": "1.11.19",
+    "dotenv": "17.2.3",
+    "express": "5.1.0",
+    "helmet": "8.1.0",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.15",
+    "minimist": "1.2.5",
+    "morgan": "1.12.1",
+    "pino": "9.6.0",
+    "uuid": "11.1.1",
+    "validator": "13.15.35",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}

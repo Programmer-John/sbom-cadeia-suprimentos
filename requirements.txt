@@ -1,0 +1,2 @@
+# Apenas para gerar as figuras (scripts/make_figures.py). A PoC usa só a biblioteca padrão.
+matplotlib==3.10.*
