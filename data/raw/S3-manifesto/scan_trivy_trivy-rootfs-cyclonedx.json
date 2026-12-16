@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2801d-bd71-78f7-8832-aef649f2eb33",
+  "CreatedAt": "2026-12-16T15:29:22.4175877-03:00",
+  "ArtifactName": "C:\\Users\\John Farias\\Documents\\sbom-cadeia-suprimentos\\data\\raw\\S3-manifesto\\sbom_trivy-rootfs.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Node.js",
+      "Class": "lang-pkgs",
+      "Type": "node-pkg",
+      "Packages": [
+        {
+          "ID": "pedidos-api@1.0.0",
+          "Name": "pedidos-api",
+          "Identifier": {
+            "PURL": "pkg:npm/pedidos-api@1.0.0",
+            "UID": "4d23d7a58a1ee920",
+            "BOMRef": "pkg:npm/pedidos-api@1.0.0"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "package.json",
+          "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+          "Digests": [
+            {
+              "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+              "Source": "file-content"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3206 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a28017-5e18-792a-8bf5-72c8aa4e656f",
+  "CreatedAt": "2026-12-16T15:22:24.7926007-03:00",
+  "ArtifactName": "C:\\Users\\John Farias\\Documents\\sbom-cadeia-suprimentos\\data\\raw\\S2-instalado\\sbom_trivy-rootfs.spdx.json",
+  "ArtifactType": "spdx",
+  "Results": [
+    {
+      "Target": "Node.js",
+      "Class": "lang-pkgs",
+      "Type": "node-pkg",
+      "Packages": [
+        {
+          "ID": "accepts@2.0.0",
+          "Name": "accepts",
+          "Identifier": {
+            "PURL": "pkg:npm/accepts@2.0.0",
+            "UID": "15754d74dc18caa7"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/accepts/package.json",
+          "Digest": "sha1:fd857ae03bf3a5a5763474aa25ee8b75f706f3fd",
+          "Digests": [
+            {
+              "Digest": "sha1:fd857ae03bf3a5a5763474aa25ee8b75f706f3fd",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "atomic-sleep@1.0.0",
+          "Name": "atomic-sleep",
+          "Identifier": {
+            "PURL": "pkg:npm/atomic-sleep@1.0.0",
+            "UID": "b08c3e264e99543d"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/atomic-sleep/package.json",
+          "Digest": "sha1:cfd7f0ebd46d67b7b833968ef81d1f74e74a1556",
+          "Digests": [
+            {
+              "Digest": "sha1:cfd7f0ebd46d67b7b833968ef81d1f74e74a1556",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "basic-auth@2.0.1",
+          "Name": "basic-auth",
+          "Identifier": {
+            "PURL": "pkg:npm/basic-auth@2.0.1",
+            "UID": "74a21edfe194e527"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/basic-auth/package.json",
+          "Digest": "sha1:b2df92eda0861bfdf03b3689d8e6a53bbd607901",
+          "Digests": [
+            {
+              "Digest": "sha1:b2df92eda0861bfdf03b3689d8e6a53bbd607901",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "body-parser@2.4.0",
+          "Name": "body-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/body-parser@2.4.0",
+            "UID": "3fa8be9533ea0b8a"
+          },
+          "Version": "2.4.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/body-parser/package.json",
+          "Digest": "sha1:5719631fbe161749f6df0daa73b492250d1ff179",
+          "Digests": [
+            {
+              "Digest": "sha1:5719631fbe161749f6df0daa73b492250d1ff179",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "buffer-equal-constant-time@1.0.1",
+          "Name": "buffer-equal-constant-time",
+          "Identifier": {
+            "PURL": "pkg:npm/buffer-equal-constant-time@1.0.1",
+            "UID": "44f8032d62cd7227"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "FilePath": "node_modules/buffer-equal-constant-time/package.json",
+          "Digest": "sha1:3a3f4f93fac0040b6a34e7c37406e6af989b4138",
+          "Digests": [
+            {
+              "Digest": "sha1:3a3f4f93fac0040b6a34e7c37406e6af989b4138",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "bytes@3.1.2",
+          "Name": "bytes",
+          "Identifier": {
+            "PURL": "pkg:npm/bytes@3.1.2",
+            "UID": "3cd7377adce1cb3e"
+          },
+          "Version": "3.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/bytes/package.json",
+          "Digest": "sha1:d8fe3e70eb4ecf4bf58385e4b27f89b7ce656a28",
+          "Digests": [
+            {
+              "Digest": "sha1:d8fe3e70eb4ecf4bf58385e4b27f89b7ce656a28",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "call-bind-apply-helpers@1.0.2",
+          "Name": "call-bind-apply-helpers",
+          "Identifier": {
+            "PURL": "pkg:npm/call-bind-apply-helpers@1.0.2",
+            "UID": "b0af2863c28f78e6"
+          },
+          "Version": "1.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/call-bind-apply-helpers/package.json",
+          "Digest": "sha1:ba7d54557351d8746e4d2f88e7d4106ca4d0d541",
+          "Digests": [
+            {
+              "Digest": "sha1:ba7d54557351d8746e4d2f88e7d4106ca4d0d541",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "call-bound@1.0.4",
+          "Name": "call-bound",
+          "Identifier": {
+            "PURL": "pkg:npm/call-bound@1.0.4",
+            "UID": "6447e0419e3f70f6"
+          },
+          "Version": "1.0.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/call-bound/package.json",
+          "Digest": "sha1:7c7c20ff22ed55c0f73a9ca1e378190b9ab3ba29",
+          "Digests": [
+            {
+              "Digest": "sha1:7c7c20ff22ed55c0f73a9ca1e378190b9ab3ba29",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "commander@12.1.0",
+          "Name": "commander",
+          "Identifier": {
+            "PURL": "pkg:npm/commander@12.1.0",
+            "UID": "fc834bad832bf9d3"
+          },
+          "Version": "12.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/commander/package.json",
+          "Digest": "sha1:9a88f50fdca46ed3c2a953080c9a8ac873f41295",
+          "Digests": [
+            {
+              "Digest": "sha1:9a88f50fdca46ed3c2a953080c9a8ac873f41295",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "content-disposition@1.1.0",
+          "Name": "content-disposition",
+          "Identifier": {
+            "PURL": "pkg:npm/content-disposition@1.1.0",
+            "UID": "35a78ff7273303c5"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/content-disposition/package.json",
+          "Digest": "sha1:b25fb1bf88a18844ca0717ab16466a7d7dbcbecc",
+          "Digests": [
+            {
+              "Digest": "sha1:b25fb1bf88a18844ca0717ab16466a7d7dbcbecc",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "content-type@1.0.5",
+          "Name": "content-type",
+          "Identifier": {
+            "PURL": "pkg:npm/content-type@1.0.5",
+            "UID": "43150040f3318796"
+          },
+          "Version": "1.0.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/content-type/package.json",
+          "Digest": "sha1:1545c6d8538d7e59f375d4ae4b0e0d10471a6c1c",
+          "Digests": [
+            {
+              "Digest": "sha1:1545c6d8538d7e59f375d4ae4b0e0d10471a6c1c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "content-type@2.1.0",
+          "Name": "content-type",
+          "Identifier": {
+            "PURL": "pkg:npm/content-type@2.1.0",
+            "UID": "c746fac41d1a6a0b"
+          },
+          "Version": "2.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/body-parser/node_modules/content-type/package.json",
+          "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+          "Digests": [
+            {
+              "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "content-type@2.1.0",
+          "Name": "content-type",
+          "Identifier": {
+            "PURL": "pkg:npm/content-type@2.1.0",
+            "UID": "5c8b3a3754ca5055"
+          },
+          "Version": "2.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/negotiator/node_modules/content-type/package.json",
+          "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+          "Digests": [
+            {
+              "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "content-type@2.1.0",
+          "Name": "content-type",
+          "Identifier": {
+            "PURL": "pkg:npm/content-type@2.1.0",
+            "UID": "846653c3f03271a"
+          },
+          "Version": "2.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/type-is/node_modules/content-type/package.json",
+          "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+          "Digests": [
+            {
+              "Digest": "sha1:e86542b6d0ac9e071c1dcde7d6c74bcb6963003a",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "cookie@0.7.2",
+          "Name": "cookie",
+          "Identifier": {
+            "PURL": "pkg:npm/cookie@0.7.2",
+            "UID": "964fbefc6e34ef49"
+          },
+          "Version": "0.7.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/cookie/package.json",
+          "Digest": "sha1:49ffb97b37b2a7b8b0967428ca088145d3483365",
+          "Digests": [
+            {
+              "Digest": "sha1:49ffb97b37b2a7b8b0967428ca088145d3483365",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "cookie-signature@1.2.2",
+          "Name": "cookie-signature",
+          "Identifier": {
+            "PURL": "pkg:npm/cookie-signature@1.2.2",
+            "UID": "2b80158346511ab8"
+          },
+          "Version": "1.2.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/cookie-signature/package.json",
+          "Digest": "sha1:1a62347d6999f7e4f3859f5172738a99f7305435",
+          "Digests": [
+            {
+              "Digest": "sha1:1a62347d6999f7e4f3859f5172738a99f7305435",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "cors@2.8.5",
+          "Name": "cors",
+          "Identifier": {
+            "PURL": "pkg:npm/cors@2.8.5",
+            "UID": "12a800400aab2a92"
+          },
+          "Version": "2.8.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/cors/package.json",
+          "Digest": "sha1:b8a30eaf1dbed2ac75ec546af07524622335020a",
+          "Digests": [
+            {
+              "Digest": "sha1:b8a30eaf1dbed2ac75ec546af07524622335020a",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "dayjs@1.11.19",
+          "Name": "dayjs",
+          "Identifier": {
+            "PURL": "pkg:npm/dayjs@1.11.19",
+            "UID": "c00ee81a6e2e5b37"
+          },
+          "Version": "1.11.19",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/dayjs/package.json",
+          "Digest": "sha1:3ff5826c0e335a01e82d6e78f1009bfc2b1ca188",
+          "Digests": [
+            {
+              "Digest": "sha1:3ff5826c0e335a01e82d6e78f1009bfc2b1ca188",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "debug@2.6.9",
+          "Name": "debug",
+          "Identifier": {
+            "PURL": "pkg:npm/debug@2.6.9",
+            "UID": "6f37bf6271a9053b"
+          },
+          "Version": "2.6.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/morgan/node_modules/debug/package.json",
+          "Digest": "sha1:8ebf0f80660d982fc68f00f82855696157e74b10",
+          "Digests": [
+            {
+              "Digest": "sha1:8ebf0f80660d982fc68f00f82855696157e74b10",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "debug@4.4.3",
+          "Name": "debug",
+          "Identifier": {
+            "PURL": "pkg:npm/debug@4.4.3",
+            "UID": "fd6057edee6b2918"
+          },
+          "Version": "4.4.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/debug/package.json",
+          "Digest": "sha1:f1c3de400f61581ce6d6d43f9ec4c456cb8017f7",
+          "Digests": [
+            {
+              "Digest": "sha1:f1c3de400f61581ce6d6d43f9ec4c456cb8017f7",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "depd@2.0.0",
+          "Name": "depd",
+          "Identifier": {
+            "PURL": "pkg:npm/depd@2.0.0",
+            "UID": "6b82fe76fe38895d"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/depd/package.json",
+          "Digest": "sha1:3c10082c1464a6f589aa10cda88285e780ebf857",
+          "Digests": [
+            {
+              "Digest": "sha1:3c10082c1464a6f589aa10cda88285e780ebf857",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "dotenv@17.2.3",
+          "Name": "dotenv",
+          "Identifier": {
+            "PURL": "pkg:npm/dotenv@17.2.3",
+            "UID": "799a3d0ca1019d37"
+          },
+          "Version": "17.2.3",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "FilePath": "node_modules/dotenv/package.json",
+          "Digest": "sha1:809b9d48b1944a49af9a04b0d143e13f9c77789e",
+          "Digests": [
+            {
+              "Digest": "sha1:809b9d48b1944a49af9a04b0d143e13f9c77789e",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "dunder-proto@1.0.1",
+          "Name": "dunder-proto",
+          "Identifier": {
+            "PURL": "pkg:npm/dunder-proto@1.0.1",
+            "UID": "bfec9738dc601fd4"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/dunder-proto/package.json",
+          "Digest": "sha1:d4f4da85fa9e51b4843d29d7e541991cf377b8d5",
+          "Digests": [
+            {
+              "Digest": "sha1:d4f4da85fa9e51b4843d29d7e541991cf377b8d5",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "ecdsa-sig-formatter@1.0.11",
+          "Name": "ecdsa-sig-formatter",
+          "Identifier": {
+            "PURL": "pkg:npm/ecdsa-sig-formatter@1.0.11",
+            "UID": "f84a27c3871fe4a0"
+          },
+          "Version": "1.0.11",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "FilePath": "node_modules/ecdsa-sig-formatter/package.json",
+          "Digest": "sha1:27c8cfe348d302afe43e0c2b496c8e0747c326bb",
+          "Digests": [
+            {
+              "Digest": "sha1:27c8cfe348d302afe43e0c2b496c8e0747c326bb",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "ee-first@1.1.1",
+          "Name": "ee-first",
+          "Identifier": {
+            "PURL": "pkg:npm/ee-first@1.1.1",
+            "UID": "f2b48a8d01371007"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/ee-first/package.json",
+          "Digest": "sha1:7ffe61f87f94a558fabc177cad5c9b90b16481cf",
+          "Digests": [
+            {
+              "Digest": "sha1:7ffe61f87f94a558fabc177cad5c9b90b16481cf",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "encodeurl@2.0.3",
+          "Name": "encodeurl",
+          "Identifier": {
+            "PURL": "pkg:npm/encodeurl@2.0.3",
+            "UID": "fb59c54b2c237e19"
+          },
+          "Version": "2.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/encodeurl/package.json",
+          "Digest": "sha1:d1b495645baf43bc4a329a7013c03352a5c46597",
+          "Digests": [
+            {
+              "Digest": "sha1:d1b495645baf43bc4a329a7013c03352a5c46597",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "es-define-property@1.0.1",
+          "Name": "es-define-property",
+          "Identifier": {
+            "PURL": "pkg:npm/es-define-property@1.0.1",
+            "UID": "41dbd5cf4c236c6b"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/es-define-property/package.json",
+          "Digest": "sha1:f1a35cb43fefef0d0e60920c4df5313ba630ee6d",
+          "Digests": [
+            {
+              "Digest": "sha1:f1a35cb43fefef0d0e60920c4df5313ba630ee6d",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "es-errors@1.3.0",
+          "Name": "es-errors",
+          "Identifier": {
+            "PURL": "pkg:npm/es-errors@1.3.0",
+            "UID": "c8ac35fbdda22454"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/es-errors/package.json",
+          "Digest": "sha1:d13bcb37ab6ab7f0911ce728148cb1c8485a81d1",
+          "Digests": [
+            {
+              "Digest": "sha1:d13bcb37ab6ab7f0911ce728148cb1c8485a81d1",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "es-object-atoms@1.1.2",
+          "Name": "es-object-atoms",
+          "Identifier": {
+            "PURL": "pkg:npm/es-object-atoms@1.1.2",
+            "UID": "29eb23d88db57b8"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/es-object-atoms/package.json",
+          "Digest": "sha1:0853e1408fe604d6608cb5e7a341b00bff119d62",
+          "Digests": [
+            {
+              "Digest": "sha1:0853e1408fe604d6608cb5e7a341b00bff119d62",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "escape-html@1.0.3",
+          "Name": "escape-html",
+          "Identifier": {
+            "PURL": "pkg:npm/escape-html@1.0.3",
+            "UID": "34d5ada3fa1c19ea"
+          },
+          "Version": "1.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/escape-html/package.json",
+          "Digest": "sha1:f9d3fd64a0196e77965489ce9b81fe4ce3a9ecb1",
+          "Digests": [
+            {
+              "Digest": "sha1:f9d3fd64a0196e77965489ce9b81fe4ce3a9ecb1",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "etag@1.8.1",
+          "Name": "etag",
+          "Identifier": {
+            "PURL": "pkg:npm/etag@1.8.1",
+            "UID": "25c50630cd678cfb"
+          },
+          "Version": "1.8.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/etag/package.json",
+          "Digest": "sha1:e2debd5c6530254abe164bbd44f1e48b7c7c0018",
+          "Digests": [
+            {
+              "Digest": "sha1:e2debd5c6530254abe164bbd44f1e48b7c7c0018",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "express@5.1.0",
+          "Name": "express",
+          "Identifier": {
+            "PURL": "pkg:npm/express@5.1.0",
+            "UID": "f38642b821be6874"
+          },
+          "Version": "5.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/express/package.json",
+          "Digest": "sha1:89ececd8f48e90f19bb17b65e659e0f5787a881e",
+          "Digests": [
+            {
+              "Digest": "sha1:89ececd8f48e90f19bb17b65e659e0f5787a881e",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "fast-redact@3.5.0",
+          "Name": "fast-redact",
+          "Identifier": {
+            "PURL": "pkg:npm/fast-redact@3.5.0",
+            "UID": "10edabb6a18464ea"
+          },
+          "Version": "3.5.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/fast-redact/package.json",
+          "Digest": "sha1:b89447a56f9fe98ef25e434d9be9068636410790",
+          "Digests": [
+            {
+              "Digest": "sha1:b89447a56f9fe98ef25e434d9be9068636410790",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "finalhandler@2.1.1",
+          "Name": "finalhandler",
+          "Identifier": {
+            "PURL": "pkg:npm/finalhandler@2.1.1",
+            "UID": "4d3689f2f75335b"
+          },
+          "Version": "2.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/finalhandler/package.json",
+          "Digest": "sha1:254bbbfb1756599c2c9b847ad48f931926f638f7",
+          "Digests": [
+            {
+              "Digest": "sha1:254bbbfb1756599c2c9b847ad48f931926f638f7",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "forwarded@0.2.0",
+          "Name": "forwarded",
+          "Identifier": {
+            "PURL": "pkg:npm/forwarded@0.2.0",
+            "UID": "3ec17d3c440b511"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/forwarded/package.json",
+          "Digest": "sha1:5d558cad52024d41373ae030c0d7ff67e8dfd7fe",
+          "Digests": [
+            {
+              "Digest": "sha1:5d558cad52024d41373ae030c0d7ff67e8dfd7fe",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "fresh@2.0.0",
+          "Name": "fresh",
+          "Identifier": {
+            "PURL": "pkg:npm/fresh@2.0.0",
+            "UID": "dd47a62c1a5bc786"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/fresh/package.json",
+          "Digest": "sha1:92119f5413f0979048447b57fc3d7e36f1ee7961",
+          "Digests": [
+            {
+              "Digest": "sha1:92119f5413f0979048447b57fc3d7e36f1ee7961",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "function-bind@1.1.2",
+          "Name": "function-bind",
+          "Identifier": {
+            "PURL": "pkg:npm/function-bind@1.1.2",
+            "UID": "821b80d897bf72cb"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/function-bind/package.json",
+          "Digest": "sha1:1fdcd92c6ad33cfab1c556504198e29a38759a7c",
+          "Digests": [
+            {
+              "Digest": "sha1:1fdcd92c6ad33cfab1c556504198e29a38759a7c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "get-intrinsic@1.3.0",
+          "Name": "get-intrinsic",
+          "Identifier": {
+            "PURL": "pkg:npm/get-intrinsic@1.3.0",
+            "UID": "90ce9ca5d66cc5e1"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/get-intrinsic/package.json",
+          "Digest": "sha1:43046e9d01abc17bd97dcfc2dd8fa25bf8f8619c",
+          "Digests": [
+            {
+              "Digest": "sha1:43046e9d01abc17bd97dcfc2dd8fa25bf8f8619c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "get-proto@1.0.1",
+          "Name": "get-proto",
+          "Identifier": {
+            "PURL": "pkg:npm/get-proto@1.0.1",
+            "UID": "ef824dd566f43c88"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/get-proto/package.json",
+          "Digest": "sha1:6dbd8c5f598b42b9445a7958c5749122e09158d4",
+          "Digests": [
+            {
+              "Digest": "sha1:6dbd8c5f598b42b9445a7958c5749122e09158d4",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "gopd@1.2.0",
+          "Name": "gopd",
+          "Identifier": {
+            "PURL": "pkg:npm/gopd@1.2.0",
+            "UID": "685fcd686a37329d"
+          },
+          "Version": "1.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/gopd/package.json",
+          "Digest": "sha1:682b4b77bd041501546a485298d662b1a54de702",
+          "Digests": [
+            {
+              "Digest": "sha1:682b4b77bd041501546a485298d662b1a54de702",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "has-symbols@1.1.0",
+          "Name": "has-symbols",
+          "Identifier": {
+            "PURL": "pkg:npm/has-symbols@1.1.0",
+            "UID": "5066553fe4a3396d"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/has-symbols/package.json",
+          "Digest": "sha1:8e49a565463e9e23d9c32d8ccc18009321af19bf",
+          "Digests": [
+            {
+              "Digest": "sha1:8e49a565463e9e23d9c32d8ccc18009321af19bf",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "hasown@2.0.4",
+          "Name": "hasown",
+          "Identifier": {
+            "PURL": "pkg:npm/hasown@2.0.4",
+            "UID": "8336675461c47d54"
+          },
+          "Version": "2.0.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/hasown/package.json",
+          "Digest": "sha1:20b8413c56a043957db91142e64e2a8afe1c2204",
+          "Digests": [
+            {
+              "Digest": "sha1:20b8413c56a043957db91142e64e2a8afe1c2204",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "helmet@8.1.0",
+          "Name": "helmet",
+          "Identifier": {
+            "PURL": "pkg:npm/helmet@8.1.0",
+            "UID": "5e236e62d2501b94"
+          },
+          "Version": "8.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/helmet/package.json",
+          "Digest": "sha1:c8cd7d3b19fc494b6c847206bbf49b9ef24e4eed",
+          "Digests": [
+            {
+              "Digest": "sha1:c8cd7d3b19fc494b6c847206bbf49b9ef24e4eed",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "http-errors@2.0.1",
+          "Name": "http-errors",
+          "Identifier": {
+            "PURL": "pkg:npm/http-errors@2.0.1",
+            "UID": "1f7efbb9d08c5bcd"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/http-errors/package.json",
+          "Digest": "sha1:23e3c3f5ca5a315e223ba47751bacc3550a10865",
+          "Digests": [
+            {
+              "Digest": "sha1:23e3c3f5ca5a315e223ba47751bacc3550a10865",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "iconv-lite@0.7.3",
+          "Name": "iconv-lite",
+          "Identifier": {
+            "PURL": "pkg:npm/iconv-lite@0.7.3",
+            "UID": "6dc432e0648a1eba"
+          },
+          "Version": "0.7.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/iconv-lite/package.json",
+          "Digest": "sha1:8cf11c539451d285c8b3b12f5f8948dad8a77872",
+          "Digests": [
+            {
+              "Digest": "sha1:8cf11c539451d285c8b3b12f5f8948dad8a77872",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "inherits@2.0.4",
+          "Name": "inherits",
+          "Identifier": {
+            "PURL": "pkg:npm/inherits@2.0.4",
+            "UID": "cf04f2b097afb4d7"
+          },
+          "Version": "2.0.4",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/inherits/package.json",
+          "Digest": "sha1:62b11dd736a0047fbd8d2dc0406d2118a549a359",
+          "Digests": [
+            {
+              "Digest": "sha1:62b11dd736a0047fbd8d2dc0406d2118a549a359",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "ipaddr.js@1.9.1",
+          "Name": "ipaddr.js",
+          "Identifier": {
+            "PURL": "pkg:npm/ipaddr.js@1.9.1",
+            "UID": "418739154c9a5194"
+          },
+          "Version": "1.9.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/ipaddr.js/package.json",
+          "Digest": "sha1:532be044ce57a9f81fed35f3742767f587cfbc95",
+          "Digests": [
+            {
+              "Digest": "sha1:532be044ce57a9f81fed35f3742767f587cfbc95",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "is-promise@4.0.0",
+          "Name": "is-promise",
+          "Identifier": {
+            "PURL": "pkg:npm/is-promise@4.0.0",
+            "UID": "f0658529957a9fac"
+          },
+          "Version": "4.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/is-promise/package.json",
+          "Digest": "sha1:ef5c07f3b47437eb296ea914e2c1b546ab42f6c7",
+          "Digests": [
+            {
+              "Digest": "sha1:ef5c07f3b47437eb296ea914e2c1b546ab42f6c7",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "jsonwebtoken@8.5.1",
+          "Name": "jsonwebtoken",
+          "Identifier": {
+            "PURL": "pkg:npm/jsonwebtoken@8.5.1",
+            "UID": "b4b45760a8373da0"
+          },
+          "Version": "8.5.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/jsonwebtoken/package.json",
+          "Digest": "sha1:33689346863cb3fdebe58f5ecd52b55dafab60b3",
+          "Digests": [
+            {
+              "Digest": "sha1:33689346863cb3fdebe58f5ecd52b55dafab60b3",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "jwa@1.4.2",
+          "Name": "jwa",
+          "Identifier": {
+            "PURL": "pkg:npm/jwa@1.4.2",
+            "UID": "2ef936b07543f314"
+          },
+          "Version": "1.4.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/jwa/package.json",
+          "Digest": "sha1:41815ed030addaab52fbaee0ea72cd04e7ffb4aa",
+          "Digests": [
+            {
+              "Digest": "sha1:41815ed030addaab52fbaee0ea72cd04e7ffb4aa",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "jws@3.2.3",
+          "Name": "jws",
+          "Identifier": {
+            "PURL": "pkg:npm/jws@3.2.3",
+            "UID": "1bef064396318996"
+          },
+          "Version": "3.2.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/jws/package.json",
+          "Digest": "sha1:ecfb657d6de6b9cc7834b37c5dbc46d7239c9a89",
+          "Digests": [
+            {
+              "Digest": "sha1:ecfb657d6de6b9cc7834b37c5dbc46d7239c9a89",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash@4.17.15",
+          "Name": "lodash",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "Version": "4.17.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash/package.json",
+          "Digest": "sha1:0000fa846179c514439cafe52fa3d2508f5dc27c",
+          "Digests": [
+            {
+              "Digest": "sha1:0000fa846179c514439cafe52fa3d2508f5dc27c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.includes@4.3.0",
+          "Name": "lodash.includes",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.includes@4.3.0",
+            "UID": "1b697696f336a58f"
+          },
+          "Version": "4.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.includes/package.json",
+          "Digest": "sha1:6f588b9569a6f811ea6d01adc8e93ffb67816a61",
+          "Digests": [
+            {
+              "Digest": "sha1:6f588b9569a6f811ea6d01adc8e93ffb67816a61",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.isboolean@3.0.3",
+          "Name": "lodash.isboolean",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.isboolean@3.0.3",
+            "UID": "4262362670707d6b"
+          },
+          "Version": "3.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.isboolean/package.json",
+          "Digest": "sha1:fe84e45ad2699493e5c11f81a126c9740ada2af0",
+          "Digests": [
+            {
+              "Digest": "sha1:fe84e45ad2699493e5c11f81a126c9740ada2af0",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.isinteger@4.0.4",
+          "Name": "lodash.isinteger",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.isinteger@4.0.4",
+            "UID": "2dfe72320b4e5349"
+          },
+          "Version": "4.0.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.isinteger/package.json",
+          "Digest": "sha1:ae54d3ab77e3dff45f4f1f9258fe5cbea7c5c482",
+          "Digests": [
+            {
+              "Digest": "sha1:ae54d3ab77e3dff45f4f1f9258fe5cbea7c5c482",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.isnumber@3.0.3",
+          "Name": "lodash.isnumber",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.isnumber@3.0.3",
+            "UID": "6fe93573907f3159"
+          },
+          "Version": "3.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.isnumber/package.json",
+          "Digest": "sha1:dc54adda0bbd00c611bfeb71bbaef7442d279574",
+          "Digests": [
+            {
+              "Digest": "sha1:dc54adda0bbd00c611bfeb71bbaef7442d279574",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.isplainobject@4.0.6",
+          "Name": "lodash.isplainobject",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.isplainobject@4.0.6",
+            "UID": "7d918cfdb11eb6a8"
+          },
+          "Version": "4.0.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.isplainobject/package.json",
+          "Digest": "sha1:6077efffe6d9447cc0c9d7b804f0b545b5b974fd",
+          "Digests": [
+            {
+              "Digest": "sha1:6077efffe6d9447cc0c9d7b804f0b545b5b974fd",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.isstring@4.0.1",
+          "Name": "lodash.isstring",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.isstring@4.0.1",
+            "UID": "ab5fbe38f9655455"
+          },
+          "Version": "4.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.isstring/package.json",
+          "Digest": "sha1:7533219e98c934743bf32bcaa0bcecf620e08e2d",
+          "Digests": [
+            {
+              "Digest": "sha1:7533219e98c934743bf32bcaa0bcecf620e08e2d",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "lodash.once@4.1.1",
+          "Name": "lodash.once",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.once@4.1.1",
+            "UID": "7f1d1f3d2389ccea"
+          },
+          "Version": "4.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/lodash.once/package.json",
+          "Digest": "sha1:11b689c5a4124da0cb1a49c21475cefe8b5fd999",
+          "Digests": [
+            {
+              "Digest": "sha1:11b689c5a4124da0cb1a49c21475cefe8b5fd999",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "math-intrinsics@1.1.0",
+          "Name": "math-intrinsics",
+          "Identifier": {
+            "PURL": "pkg:npm/math-intrinsics@1.1.0",
+            "UID": "f05cc225bd0b5f38"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/math-intrinsics/package.json",
+          "Digest": "sha1:017b2996c50a49f073f75e2cb92b61b9d4258bce",
+          "Digests": [
+            {
+              "Digest": "sha1:017b2996c50a49f073f75e2cb92b61b9d4258bce",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "media-typer@1.1.1",
+          "Name": "media-typer",
+          "Identifier": {
+            "PURL": "pkg:npm/media-typer@1.1.1",
+            "UID": "29890327d1bc6f24"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/media-typer/package.json",
+          "Digest": "sha1:d91ad8a9a5485c1767c04ab2729c7ce57f576d74",
+          "Digests": [
+            {
+              "Digest": "sha1:d91ad8a9a5485c1767c04ab2729c7ce57f576d74",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "merge-descriptors@2.0.0",
+          "Name": "merge-descriptors",
+          "Identifier": {
+            "PURL": "pkg:npm/merge-descriptors@2.0.0",
+            "UID": "ca82c951e60ac7d8"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/merge-descriptors/package.json",
+          "Digest": "sha1:1e6268c8f49caeefb94aed3ce5b030bf746bcbd1",
+          "Digests": [
+            {
+              "Digest": "sha1:1e6268c8f49caeefb94aed3ce5b030bf746bcbd1",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "mime-db@1.54.0",
+          "Name": "mime-db",
+          "Identifier": {
+            "PURL": "pkg:npm/mime-db@1.54.0",
+            "UID": "73c06117a2358684"
+          },
+          "Version": "1.54.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/mime-db/package.json",
+          "Digest": "sha1:3b540054dd7a6dc367585ac631b02aa6f81e04a1",
+          "Digests": [
+            {
+              "Digest": "sha1:3b540054dd7a6dc367585ac631b02aa6f81e04a1",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "mime-types@3.0.2",
+          "Name": "mime-types",
+          "Identifier": {
+            "PURL": "pkg:npm/mime-types@3.0.2",
+            "UID": "959262c9010507ad"
+          },
+          "Version": "3.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/mime-types/package.json",
+          "Digest": "sha1:61ea7f24521343cbc1774725f5ace3ad0cf85a9f",
+          "Digests": [
+            {
+              "Digest": "sha1:61ea7f24521343cbc1774725f5ace3ad0cf85a9f",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "minimist@1.2.5",
+          "Name": "minimist",
+          "Identifier": {
+            "PURL": "pkg:npm/minimist@1.2.5",
+            "UID": "b7b5827ad04d3074"
+          },
+          "Version": "1.2.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/minimist/package.json",
+          "Digest": "sha1:35f4127bf5657e9ac4ec85015245858ba66416a2",
+          "Digests": [
+            {
+              "Digest": "sha1:35f4127bf5657e9ac4ec85015245858ba66416a2",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "morgan@1.12.1",
+          "Name": "morgan",
+          "Identifier": {
+            "PURL": "pkg:npm/morgan@1.12.1",
+            "UID": "c30e782ab5dc88eb"
+          },
+          "Version": "1.12.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/morgan/package.json",
+          "Digest": "sha1:41bc2e956bf26d1cf7f26633d3d20df09824f641",
+          "Digests": [
+            {
+              "Digest": "sha1:41bc2e956bf26d1cf7f26633d3d20df09824f641",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "ms@2.0.0",
+          "Name": "ms",
+          "Identifier": {
+            "PURL": "pkg:npm/ms@2.0.0",
+            "UID": "d30c57b677c930fd"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/morgan/node_modules/ms/package.json",
+          "Digest": "sha1:4d354da7ece1c7d5689b8104f3b6f3dcbac7790e",
+          "Digests": [
+            {
+              "Digest": "sha1:4d354da7ece1c7d5689b8104f3b6f3dcbac7790e",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "ms@2.1.3",
+          "Name": "ms",
+          "Identifier": {
+            "PURL": "pkg:npm/ms@2.1.3",
+            "UID": "fc9bfb4666eadbf6"
+          },
+          "Version": "2.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/ms/package.json",
+          "Digest": "sha1:c290eb97736177176d071da4ac855ab995685c97",
+          "Digests": [
+            {
+              "Digest": "sha1:c290eb97736177176d071da4ac855ab995685c97",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "negotiator@1.1.0",
+          "Name": "negotiator",
+          "Identifier": {
+            "PURL": "pkg:npm/negotiator@1.1.0",
+            "UID": "cfa73f2b674caeb1"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/negotiator/package.json",
+          "Digest": "sha1:5a2b3b004cbe3b0dc2e56be94778ee052486af06",
+          "Digests": [
+            {
+              "Digest": "sha1:5a2b3b004cbe3b0dc2e56be94778ee052486af06",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "object-assign@4.1.1",
+          "Name": "object-assign",
+          "Identifier": {
+            "PURL": "pkg:npm/object-assign@4.1.1",
+            "UID": "e1f01f932bc5a438"
+          },
+          "Version": "4.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/object-assign/package.json",
+          "Digest": "sha1:13257489764dfb0dfce9cf643096047658a826d7",
+          "Digests": [
+            {
+              "Digest": "sha1:13257489764dfb0dfce9cf643096047658a826d7",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "object-inspect@1.14.0",
+          "Name": "object-inspect",
+          "Identifier": {
+            "PURL": "pkg:npm/object-inspect@1.14.0",
+            "UID": "b6a2d500081a586a"
+          },
+          "Version": "1.14.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/object-inspect/package.json",
+          "Digest": "sha1:921c1ec4eea38db09aeac540b61ba7dcac70cbc0",
+          "Digests": [
+            {
+              "Digest": "sha1:921c1ec4eea38db09aeac540b61ba7dcac70cbc0",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "on-exit-leak-free@2.1.2",
+          "Name": "on-exit-leak-free",
+          "Identifier": {
+            "PURL": "pkg:npm/on-exit-leak-free@2.1.2",
+            "UID": "7aa7396f0d3a792f"
+          },
+          "Version": "2.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/on-exit-leak-free/package.json",
+          "Digest": "sha1:3aea3eb6677eb8d82a8772a26572a66bfb99e571",
+          "Digests": [
+            {
+              "Digest": "sha1:3aea3eb6677eb8d82a8772a26572a66bfb99e571",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "on-finished@2.4.2",
+          "Name": "on-finished",
+          "Identifier": {
+            "PURL": "pkg:npm/on-finished@2.4.2",
+            "UID": "21541d2f7529c26b"
+          },
+          "Version": "2.4.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/on-finished/package.json",
+          "Digest": "sha1:60307242c7bca575fa8acf9857e8ceeb7acfbe83",
+          "Digests": [
+            {
+              "Digest": "sha1:60307242c7bca575fa8acf9857e8ceeb7acfbe83",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "on-headers@1.1.0",
+          "Name": "on-headers",
+          "Identifier": {
+            "PURL": "pkg:npm/on-headers@1.1.0",
+            "UID": "79fc05fb6a465639"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/on-headers/package.json",
+          "Digest": "sha1:924744de2790eee065f7c1437c9d4757cab78730",
+          "Digests": [
+            {
+              "Digest": "sha1:924744de2790eee065f7c1437c9d4757cab78730",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "once@1.4.0",
+          "Name": "once",
+          "Identifier": {
+            "PURL": "pkg:npm/once@1.4.0",
+            "UID": "e5c0d1d567598a5"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/once/package.json",
+          "Digest": "sha1:b2456f0417ad4f7dec058401908740c4da1ee7ba",
+          "Digests": [
+            {
+              "Digest": "sha1:b2456f0417ad4f7dec058401908740c4da1ee7ba",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "parseurl@1.3.3",
+          "Name": "parseurl",
+          "Identifier": {
+            "PURL": "pkg:npm/parseurl@1.3.3",
+            "UID": "15ce5b6016cd350a"
+          },
+          "Version": "1.3.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/parseurl/package.json",
+          "Digest": "sha1:646dc756ff16c464fcb63e17b2cd5ee4ad4f8b66",
+          "Digests": [
+            {
+              "Digest": "sha1:646dc756ff16c464fcb63e17b2cd5ee4ad4f8b66",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "path-to-regexp@8.4.2",
+          "Name": "path-to-regexp",
+          "Identifier": {
+            "PURL": "pkg:npm/path-to-regexp@8.4.2",
+            "UID": "d4eba2b1e4e456ed"
+          },
+          "Version": "8.4.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/path-to-regexp/package.json",
+          "Digest": "sha1:c9a3a82deddab7aa4d67d044914252f2ee161f32",
+          "Digests": [
+            {
+              "Digest": "sha1:c9a3a82deddab7aa4d67d044914252f2ee161f32",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "pedidos-api@1.0.0",
+          "Name": "pedidos-api",
+          "Identifier": {
+            "PURL": "pkg:npm/pedidos-api@1.0.0",
+            "UID": "16227815d868f8c"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "package.json",
+          "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+          "Digests": [
+            {
+              "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "pino@9.6.0",
+          "Name": "pino",
+          "Identifier": {
+            "PURL": "pkg:npm/pino@9.6.0",
+            "UID": "1fe1f1f4e308a475"
+          },
+          "Version": "9.6.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/pino/package.json",
+          "Digest": "sha1:3e39539cc791ad152f71a75eac2b91027953eb78",
+          "Digests": [
+            {
+              "Digest": "sha1:3e39539cc791ad152f71a75eac2b91027953eb78",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "pino-abstract-transport@2.0.0",
+          "Name": "pino-abstract-transport",
+          "Identifier": {
+            "PURL": "pkg:npm/pino-abstract-transport@2.0.0",
+            "UID": "2875b5f78ab86a0e"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/pino-abstract-transport/package.json",
+          "Digest": "sha1:f3a510268773df5b3c3d6951c82a37ef8944e17c",
+          "Digests": [
+            {
+              "Digest": "sha1:f3a510268773df5b3c3d6951c82a37ef8944e17c",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "pino-std-serializers@7.1.0",
+          "Name": "pino-std-serializers",
+          "Identifier": {
+            "PURL": "pkg:npm/pino-std-serializers@7.1.0",
+            "UID": "42232fc76c6b7ee5"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/pino-std-serializers/package.json",
+          "Digest": "sha1:a97b718e28f4188f3797b092545993131237954d",
+          "Digests": [
+            {
+              "Digest": "sha1:a97b718e28f4188f3797b092545993131237954d",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "process-warning@4.0.1",
+          "Name": "process-warning",
+          "Identifier": {
+            "PURL": "pkg:npm/process-warning@4.0.1",
+            "UID": "9f466d11e51d8044"
+          },
+          "Version": "4.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/process-warning/package.json",
+          "Digest": "sha1:e9079b7047b8ffd303c9102a942d9bd0338c4791",
+          "Digests": [
+            {
+              "Digest": "sha1:e9079b7047b8ffd303c9102a942d9bd0338c4791",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "proxy-addr@2.0.8",
+          "Name": "proxy-addr",
+          "Identifier": {
+            "PURL": "pkg:npm/proxy-addr@2.0.8",
+            "UID": "b618f9046ba23622"
+          },
+          "Version": "2.0.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/proxy-addr/package.json",
+          "Digest": "sha1:4fdd418618863cff3c4bdc97a8e7705ef8570185",
+          "Digests": [
+            {
+              "Digest": "sha1:4fdd418618863cff3c4bdc97a8e7705ef8570185",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "qs@6.17.2",
+          "Name": "qs",
+          "Identifier": {
+            "PURL": "pkg:npm/qs@6.17.2",
+            "UID": "973ff3725855a304"
+          },
+          "Version": "6.17.2",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "FilePath": "node_modules/qs/package.json",
+          "Digest": "sha1:a0706ba417d0c0e7aed5b286b461b020e321579e",
+          "Digests": [
+            {
+              "Digest": "sha1:a0706ba417d0c0e7aed5b286b461b020e321579e",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "quick-format-unescaped@4.0.4",
+          "Name": "quick-format-unescaped",
+          "Identifier": {
+            "PURL": "pkg:npm/quick-format-unescaped@4.0.4",
+            "UID": "600b77cf8b07815d"
+          },
+          "Version": "4.0.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/quick-format-unescaped/package.json",
+          "Digest": "sha1:180c75ee388ceddfcd2c634e16db66abe8ff018b",
+          "Digests": [
+            {
+              "Digest": "sha1:180c75ee388ceddfcd2c634e16db66abe8ff018b",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "range-parser@1.3.0",
+          "Name": "range-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/range-parser@1.3.0",
+            "UID": "954f3a40b142d807"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/range-parser/package.json",
+          "Digest": "sha1:84d3575bc43401b0716fed81678e5e2152ccdbd5",
+          "Digests": [
+            {
+              "Digest": "sha1:84d3575bc43401b0716fed81678e5e2152ccdbd5",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "raw-body@3.0.2",
+          "Name": "raw-body",
+          "Identifier": {
+            "PURL": "pkg:npm/raw-body@3.0.2",
+            "UID": "ee3134de23a489e1"
+          },
+          "Version": "3.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/raw-body/package.json",
+          "Digest": "sha1:eb13f8563311620bdb65b4f51202da9b9f9360e0",
+          "Digests": [
+            {
+              "Digest": "sha1:eb13f8563311620bdb65b4f51202da9b9f9360e0",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "real-require@0.2.0",
+          "Name": "real-require",
+          "Identifier": {
+            "PURL": "pkg:npm/real-require@0.2.0",
+            "UID": "141a8d4f1f3e54b1"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/real-require/package.json",
+          "Digest": "sha1:c597df3b832bfc6bc0f0b009e4d1f9ba2255cca1",
+          "Digests": [
+            {
+              "Digest": "sha1:c597df3b832bfc6bc0f0b009e4d1f9ba2255cca1",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "router@2.3.0",
+          "Name": "router",
+          "Identifier": {
+            "PURL": "pkg:npm/router@2.3.0",
+            "UID": "efbfc59746eb43e3"
+          },
+          "Version": "2.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/router/package.json",
+          "Digest": "sha1:594ce940ad72c202e9e4af3e365f252da3db8065",
+          "Digests": [
+            {
+              "Digest": "sha1:594ce940ad72c202e9e4af3e365f252da3db8065",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "safe-buffer@5.1.2",
+          "Name": "safe-buffer",
+          "Identifier": {
+            "PURL": "pkg:npm/safe-buffer@5.1.2",
+            "UID": "d6a4f17bb933b85c"
+          },
+          "Version": "5.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/basic-auth/node_modules/safe-buffer/package.json",
+          "Digest": "sha1:bf9a046dba09dcce1bd474ff0f84c39cb57dc5b4",
+          "Digests": [
+            {
+              "Digest": "sha1:bf9a046dba09dcce1bd474ff0f84c39cb57dc5b4",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "safe-buffer@5.2.1",
+          "Name": "safe-buffer",
+          "Identifier": {
+            "PURL": "pkg:npm/safe-buffer@5.2.1",
+            "UID": "a1e483f5dbe93e9e"
+          },
+          "Version": "5.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/safe-buffer/package.json",
+          "Digest": "sha1:6ce1dddfb8739c577ae2ad84f1aba01427791f57",
+          "Digests": [
+            {
+              "Digest": "sha1:6ce1dddfb8739c577ae2ad84f1aba01427791f57",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "safe-stable-stringify@2.5.0",
+          "Name": "safe-stable-stringify",
+          "Identifier": {
+            "PURL": "pkg:npm/safe-stable-stringify@2.5.0",
+            "UID": "9b3ffe4b4b6a578d"
+          },
+          "Version": "2.5.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/safe-stable-stringify/package.json",
+          "Digest": "sha1:7fbe83d8818942f4a13c95d9dc4a265a0a178f4d",
+          "Digests": [
+            {
+              "Digest": "sha1:7fbe83d8818942f4a13c95d9dc4a265a0a178f4d",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "safer-buffer@2.1.2",
+          "Name": "safer-buffer",
+          "Identifier": {
+            "PURL": "pkg:npm/safer-buffer@2.1.2",
+            "UID": "9f5545aef593c3f"
+          },
+          "Version": "2.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/safer-buffer/package.json",
+          "Digest": "sha1:5ed0fab8e5cac53e4d072acbd82fca9be08f5e67",
+          "Digests": [
+            {
+              "Digest": "sha1:5ed0fab8e5cac53e4d072acbd82fca9be08f5e67",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "semver@5.7.3",
+          "Name": "semver",
+          "Identifier": {
+            "PURL": "pkg:npm/semver@5.7.3",
+            "UID": "a4530e2491dd733"
+          },
+          "Version": "5.7.3",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/semver/package.json",
+          "Digest": "sha1:18dcddbfd252548cebb935fc8392ff445fa7c1ab",
+          "Digests": [
+            {
+              "Digest": "sha1:18dcddbfd252548cebb935fc8392ff445fa7c1ab",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "send@1.2.1",
+          "Name": "send",
+          "Identifier": {
+            "PURL": "pkg:npm/send@1.2.1",
+            "UID": "8803e7719e0724ce"
+          },
+          "Version": "1.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/send/package.json",
+          "Digest": "sha1:b5a49ed6c517ecf314c8457c7042fd9e87bfa740",
+          "Digests": [
+            {
+              "Digest": "sha1:b5a49ed6c517ecf314c8457c7042fd9e87bfa740",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "serve-static@2.2.1",
+          "Name": "serve-static",
+          "Identifier": {
+            "PURL": "pkg:npm/serve-static@2.2.1",
+            "UID": "b1becc745c238516"
+          },
+          "Version": "2.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/serve-static/package.json",
+          "Digest": "sha1:f113ceb877f90f40c57b0ef266448488ef5edade",
+          "Digests": [
+            {
+              "Digest": "sha1:f113ceb877f90f40c57b0ef266448488ef5edade",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "setprototypeof@1.2.0",
+          "Name": "setprototypeof",
+          "Identifier": {
+            "PURL": "pkg:npm/setprototypeof@1.2.0",
+            "UID": "e9c7c2b83cf494b5"
+          },
+          "Version": "1.2.0",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/setprototypeof/package.json",
+          "Digest": "sha1:cbf2d7ae54256a7ab84245eb6d72c56f6a015453",
+          "Digests": [
+            {
+              "Digest": "sha1:cbf2d7ae54256a7ab84245eb6d72c56f6a015453",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "side-channel@1.1.1",
+          "Name": "side-channel",
+          "Identifier": {
+            "PURL": "pkg:npm/side-channel@1.1.1",
+            "UID": "9054069276c7f529"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/side-channel/package.json",
+          "Digest": "sha1:9cb113c5c756091f29bad548eafe1002166a1a16",
+          "Digests": [
+            {
+              "Digest": "sha1:9cb113c5c756091f29bad548eafe1002166a1a16",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "side-channel-list@1.0.1",
+          "Name": "side-channel-list",
+          "Identifier": {
+            "PURL": "pkg:npm/side-channel-list@1.0.1",
+            "UID": "29db967c60de0a72"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/side-channel-list/package.json",
+          "Digest": "sha1:5ac3ca0b70af7d5b7c3aba36e212d2e73038cd80",
+          "Digests": [
+            {
+              "Digest": "sha1:5ac3ca0b70af7d5b7c3aba36e212d2e73038cd80",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "side-channel-map@1.0.1",
+          "Name": "side-channel-map",
+          "Identifier": {
+            "PURL": "pkg:npm/side-channel-map@1.0.1",
+            "UID": "37f0859f24f63ed2"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/side-channel-map/package.json",
+          "Digest": "sha1:ab10f444db9aa7420125e321884ca7d765854b2f",
+          "Digests": [
+            {
+              "Digest": "sha1:ab10f444db9aa7420125e321884ca7d765854b2f",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "side-channel-weakmap@1.0.2",
+          "Name": "side-channel-weakmap",
+          "Identifier": {
+            "PURL": "pkg:npm/side-channel-weakmap@1.0.2",
+            "UID": "6da2ca7f2b884d3a"
+          },
+          "Version": "1.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/side-channel-weakmap/package.json",
+          "Digest": "sha1:cdb337908d19d32a79dc189c7bce63981babc35e",
+          "Digests": [
+            {
+              "Digest": "sha1:cdb337908d19d32a79dc189c7bce63981babc35e",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "sonic-boom@4.2.1",
+          "Name": "sonic-boom",
+          "Identifier": {
+            "PURL": "pkg:npm/sonic-boom@4.2.1",
+            "UID": "f7ecec134adeaa9c"
+          },
+          "Version": "4.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/sonic-boom/package.json",
+          "Digest": "sha1:47b83412989d09abbe689b8fc558b0b0643970b4",
+          "Digests": [
+            {
+              "Digest": "sha1:47b83412989d09abbe689b8fc558b0b0643970b4",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "split2@4.2.0",
+          "Name": "split2",
+          "Identifier": {
+            "PURL": "pkg:npm/split2@4.2.0",
+            "UID": "a57cf7fc713ab0cf"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/split2/package.json",
+          "Digest": "sha1:afc01f316ab5bdca7a4226eea02e815f3e4c23c0",
+          "Digests": [
+            {
+              "Digest": "sha1:afc01f316ab5bdca7a4226eea02e815f3e4c23c0",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "statuses@2.0.2",
+          "Name": "statuses",
+          "Identifier": {
+            "PURL": "pkg:npm/statuses@2.0.2",
+            "UID": "c04e545472ad3435"
+          },
+          "Version": "2.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/statuses/package.json",
+          "Digest": "sha1:7fcf010639ac286c47c517ea92d7ab13cbbee298",
+          "Digests": [
+            {
+              "Digest": "sha1:7fcf010639ac286c47c517ea92d7ab13cbbee298",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "thread-stream@3.2.0",
+          "Name": "thread-stream",
+          "Identifier": {
+            "PURL": "pkg:npm/thread-stream@3.2.0",
+            "UID": "72690145a04c9d83"
+          },
+          "Version": "3.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/thread-stream/package.json",
+          "Digest": "sha1:4451f59f4e172cc22e9528d4421c8026fab9b246",
+          "Digests": [
+            {
+              "Digest": "sha1:4451f59f4e172cc22e9528d4421c8026fab9b246",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "toidentifier@1.0.1",
+          "Name": "toidentifier",
+          "Identifier": {
+            "PURL": "pkg:npm/toidentifier@1.0.1",
+            "UID": "bb3e03fa3ac9e665"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/toidentifier/package.json",
+          "Digest": "sha1:e8fe1d02a381b71a33e41588ae26746d34fa4903",
+          "Digests": [
+            {
+              "Digest": "sha1:e8fe1d02a381b71a33e41588ae26746d34fa4903",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "transport@0.0.1",
+          "Name": "transport",
+          "Identifier": {
+            "PURL": "pkg:npm/transport@0.0.1",
+            "UID": "c645b5af3c4f4109"
+          },
+          "Version": "0.0.1",
+          "Licenses": [
+            "NOASSERTION"
+          ],
+          "FilePath": "node_modules/pino/test/fixtures/transport/package.json",
+          "Digest": "sha1:5fd879be021524e16f9e77355f747c5f67489ae7",
+          "Digests": [
+            {
+              "Digest": "sha1:5fd879be021524e16f9e77355f747c5f67489ae7",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "type-is@2.1.0",
+          "Name": "type-is",
+          "Identifier": {
+            "PURL": "pkg:npm/type-is@2.1.0",
+            "UID": "ff85b5a9bc05234a"
+          },
+          "Version": "2.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/type-is/package.json",
+          "Digest": "sha1:59fafb2979fdea2380140945106fba906584e692",
+          "Digests": [
+            {
+              "Digest": "sha1:59fafb2979fdea2380140945106fba906584e692",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "unpipe@1.0.0",
+          "Name": "unpipe",
+          "Identifier": {
+            "PURL": "pkg:npm/unpipe@1.0.0",
+            "UID": "6359a6b7a7f46684"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/unpipe/package.json",
+          "Digest": "sha1:f67f2d17a18c3ded93c9423903df8e6678f4e416",
+          "Digests": [
+            {
+              "Digest": "sha1:f67f2d17a18c3ded93c9423903df8e6678f4e416",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "uuid@11.1.1",
+          "Name": "uuid",
+          "Identifier": {
+            "PURL": "pkg:npm/uuid@11.1.1",
+            "UID": "95d27471da0e7a25"
+          },
+          "Version": "11.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/uuid/package.json",
+          "Digest": "sha1:4a2682e59d3bcafcc20dc6eb59058cbd3493f236",
+          "Digests": [
+            {
+              "Digest": "sha1:4a2682e59d3bcafcc20dc6eb59058cbd3493f236",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "validator@13.15.35",
+          "Name": "validator",
+          "Identifier": {
+            "PURL": "pkg:npm/validator@13.15.35",
+            "UID": "b6e9d8cec64d2024"
+          },
+          "Version": "13.15.35",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/validator/package.json",
+          "Digest": "sha1:eb80193f4fd9b5609d93bf399acf2ecce162f1a0",
+          "Digests": [
+            {
+              "Digest": "sha1:eb80193f4fd9b5609d93bf399acf2ecce162f1a0",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "vary@1.1.2",
+          "Name": "vary",
+          "Identifier": {
+            "PURL": "pkg:npm/vary@1.1.2",
+            "UID": "db6a72c11cfb0332"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/vary/package.json",
+          "Digest": "sha1:82f740e2254b786f7a3a39a762d4d0fc6ec7b008",
+          "Digests": [
+            {
+              "Digest": "sha1:82f740e2254b786f7a3a39a762d4d0fc6ec7b008",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "wrappy@1.0.2",
+          "Name": "wrappy",
+          "Identifier": {
+            "PURL": "pkg:npm/wrappy@1.0.2",
+            "UID": "dce6b5a93b961afb"
+          },
+          "Version": "1.0.2",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/wrappy/package.json",
+          "Digest": "sha1:156d61004996b07079664753e7b5c415b99e4c89",
+          "Digests": [
+            {
+              "Digest": "sha1:156d61004996b07079664753e7b5c415b99e4c89",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "yaml@2.9.1",
+          "Name": "yaml",
+          "Identifier": {
+            "PURL": "pkg:npm/yaml@2.9.1",
+            "UID": "3b9d892c9dd36a76"
+          },
+          "Version": "2.9.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "FilePath": "node_modules/yaml/package.json",
+          "Digest": "sha1:e5a8d1a98155888003ebaeb1036199b4b5e72cff",
+          "Digests": [
+            {
+              "Digest": "sha1:e5a8d1a98155888003ebaeb1036199b4b5e72cff",
+              "Source": "file-content"
+            }
+          ]
+        },
+        {
+          "ID": "zod@4.6.7",
+          "Name": "zod",
+          "Identifier": {
+            "PURL": "pkg:npm/zod@4.6.7",
+            "UID": "4911ef2c2675ea0b"
+          },
+          "Version": "4.6.7",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "node_modules/zod/package.json",
+          "Digest": "sha1:4a99aca5f48bd7782cd67d2fa14931e9373f45c2",
+          "Digests": [
+            {
+              "Digest": "sha1:4a99aca5f48bd7782cd67d2fa14931e9373f45c2",
+              "Source": "file-content"
+            }
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2022-23539",
+          "VendorIDs": [
+            "GHSA-8cf7-32gw-wr33"
+          ],
+          "PkgID": "jsonwebtoken@8.5.1",
+          "PkgName": "jsonwebtoken",
+          "PkgPath": "node_modules/jsonwebtoken/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/jsonwebtoken@8.5.1",
+            "UID": "b4b45760a8373da0"
+          },
+          "InstalledVersion": "8.5.1",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2022-23539",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:fb16cf81f43afd84e3e0aaf01c4ff3cdd4c9d0354d4e7758867305c63f6d67fb",
+          "Title": "jsonwebtoken: Unrestricted key type could lead to legacy keys usagen",
+          "Description": "Versions `\u003c=8.5.1` of `jsonwebtoken` library could be misconfigured so that legacy, insecure key types are used for signature verification. For example, DSA keys could be used with the RS256 algorithm. You are affected if you are using an algorithm and a key type other than a combination listed in the GitHub Security Advisory as unaffected. This issue has been fixed, please update to version 9.0.0. This version validates for asymmetric key type and algorithm combinations. Please refer to the above mentioned algorithm / key type combinations for the valid secure configuration. After updating to version 9.0.0, if you still intend to continue with signing or verifying tokens using invalid key type/algorithm value combinations, you’ll need to set the `allowInvalidAsymmetricKeyTypes` option  to `true` in the `sign()` and/or `verify()` functions.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-327"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2022-23539",
+            "https://github.com/auth0/node-jsonwebtoken",
+            "https://github.com/auth0/node-jsonwebtoken/commit/e1fa9dcc12054a8681db4e6373da1b30cf7016e3",
+            "https://github.com/auth0/node-jsonwebtoken/security/advisories/GHSA-8cf7-32gw-wr33",
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-23539",
+            "https://security.netapp.com/advisory/ntap-20240621-0007",
+            "https://security.netapp.com/advisory/ntap-20240621-0007/",
+            "https://www.cve.org/CVERecord?id=CVE-2022-23539"
+          ],
+          "PublishedDate": "2022-12-23T00:15:12.347Z",
+          "LastModifiedDate": "2026-06-17T04:30:19.143Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-23540",
+          "VendorIDs": [
+            "GHSA-qwph-4952-7xr6"
+          ],
+          "PkgID": "jsonwebtoken@8.5.1",
+          "PkgName": "jsonwebtoken",
+          "PkgPath": "node_modules/jsonwebtoken/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/jsonwebtoken@8.5.1",
+            "UID": "b4b45760a8373da0"
+          },
+          "InstalledVersion": "8.5.1",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2022-23540",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:9f70c48b473c59cef9fbf583477f8315bb42767eaba08968fdf89523c8a741da",
+          "Title": "jsonwebtoken: Insecure default algorithm in jwt.verify() could lead to signature validation bypass",
+          "Description": "In versions `\u003c=8.5.1` of `jsonwebtoken` library, lack of algorithm definition in the `jwt.verify()` function can lead to signature validation bypass due to defaulting to the `none` algorithm for signature verification. Users are affected if you do not specify algorithms in the `jwt.verify()` function. This issue has been fixed, please update to version 9.0.0 which removes the default support for the none algorithm in the `jwt.verify()` method. There will be no impact, if you update to version 9.0.0 and you don’t need to allow for the `none` algorithm. If you need 'none' algorithm, you have to explicitly specify that in `jwt.verify()` options.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-287",
+            "CWE-347"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:L",
+              "V3Score": 6.4
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L",
+              "V3Score": 7.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:L",
+              "V3Score": 6.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2022-23540",
+            "https://github.com/auth0/node-jsonwebtoken",
+            "https://github.com/auth0/node-jsonwebtoken/commit/e1fa9dcc12054a8681db4e6373da1b30cf7016e3",
+            "https://github.com/auth0/node-jsonwebtoken/security/advisories/GHSA-qwph-4952-7xr6",
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-23540",
+            "https://security.netapp.com/advisory/ntap-20240621-0007",
+            "https://security.netapp.com/advisory/ntap-20240621-0007/",
+            "https://www.cve.org/CVERecord?id=CVE-2022-23540"
+          ],
+          "PublishedDate": "2022-12-22T19:15:08.967Z",
+          "LastModifiedDate": "2026-06-17T04:30:19.267Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-23541",
+          "VendorIDs": [
+            "GHSA-hjrf-2m68-5959"
+          ],
+          "PkgID": "jsonwebtoken@8.5.1",
+          "PkgName": "jsonwebtoken",
+          "PkgPath": "node_modules/jsonwebtoken/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/jsonwebtoken@8.5.1",
+            "UID": "b4b45760a8373da0"
+          },
+          "InstalledVersion": "8.5.1",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2022-23541",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:bc864b973c35b8ddb27ed44d3d9f35175234d9e20a2d6f7e9965ec0f1ecc1080",
+          "Title": "jsonwebtoken: Insecure implementation of key retrieval function could lead to Forgeable Public/Private Tokens from RSA to HMAC",
+          "Description": "jsonwebtoken is an implementation of JSON Web Tokens. Versions `\u003c= 8.5.1` of `jsonwebtoken` library can be misconfigured so that passing a poorly implemented key retrieval function referring to the `secretOrPublicKey` argument from the readme link will result in incorrect verification of tokens. There is a possibility of using a different algorithm and key combination in verification, other than the one that was used to sign the tokens. Specifically, tokens signed with an asymmetric public key could be verified with a symmetric HS256 algorithm. This can lead to successful validation of  forged tokens. If your application is supporting usage of both symmetric key and asymmetric key in jwt.verify() implementation with the same key retrieval function. This issue has been patched, please update to version 9.0.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-287",
+            "CWE-1259"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 5
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2022-23541",
+            "https://github.com/auth0/node-jsonwebtoken",
+            "https://github.com/auth0/node-jsonwebtoken/commit/e1fa9dcc12054a8681db4e6373da1b30cf7016e3",
+            "https://github.com/auth0/node-jsonwebtoken/releases/tag/v9.0.0",
+            "https://github.com/auth0/node-jsonwebtoken/security/advisories/GHSA-hjrf-2m68-5959",
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-23541",
+            "https://security.netapp.com/advisory/ntap-20240621-0007",
+            "https://security.netapp.com/advisory/ntap-20240621-0007/",
+            "https://www.cve.org/CVERecord?id=CVE-2022-23541"
+          ],
+          "PublishedDate": "2022-12-22T18:15:09.39Z",
+          "LastModifiedDate": "2026-06-17T04:30:19.393Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8203",
+          "VendorIDs": [
+            "GHSA-p6mc-m468-83gw"
+          ],
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "4.17.19",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2020-8203",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:654eb32df008bc6b5d55792382b93f26893aad5b532b36905136a36f621721c7",
+          "Title": "nodejs-lodash: prototype pollution in zipObjectDeep function",
+          "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770",
+            "CWE-1321"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2,
+            "ruby-advisory-db": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+              "V3Score": 7.4
+            },
+            "nvd": {
+              "V2Vector": "AV:N/AC:M/Au:N/C:N/I:P/A:P",
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+              "V2Score": 5.8,
+              "V3Score": 7.4
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2020-8203",
+            "https://github.com/advisories/GHSA-p6mc-m468-83gw",
+            "https://github.com/github/advisory-database/pull/2884",
+            "https://github.com/lodash/lodash",
+            "https://github.com/lodash/lodash/commit/c84fe82760fb2d3e03a63379b297a1cc1a2fce12",
+            "https://github.com/lodash/lodash/issues/4744",
+            "https://github.com/lodash/lodash/issues/4874",
+            "https://github.com/lodash/lodash/wiki/Changelog#v41719",
+            "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-8203.yml",
+            "https://hackerone.com/reports/712065",
+            "https://hackerone.com/reports/864701",
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+            "https://security.netapp.com/advisory/ntap-20200724-0006",
+            "https://security.netapp.com/advisory/ntap-20200724-0006/",
+            "https://ubuntu.com/security/notices/USN-8411-1",
+            "https://web.archive.org/web/20210914001339/https://github.com/lodash/lodash/issues/4744",
+            "https://www.cve.org/CVERecord?id=CVE-2020-8203",
+            "https://www.npmjs.com/advisories/1523",
+            "https://www.oracle.com//security-alerts/cpujul2021.html",
+            "https://www.oracle.com/security-alerts/cpuApr2021.html",
+            "https://www.oracle.com/security-alerts/cpuapr2022.html",
+            "https://www.oracle.com/security-alerts/cpujan2022.html",
+            "https://www.oracle.com/security-alerts/cpuoct2021.html"
+          ],
+          "PublishedDate": "2020-07-15T17:15:11.797Z",
+          "LastModifiedDate": "2026-11-02T18:18:29.9Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23337",
+          "VendorIDs": [
+            "GHSA-35jh-r3h4-6jhm"
+          ],
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2021-23337",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:e6fbdfd5861000dbe9ba4ea2e8f3d6751ac0cbbcbae49c811ff1d07b3833394d",
+          "Title": "nodejs-lodash: command injection via template",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-94"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2,
+            "ruby-advisory-db": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.2
+            },
+            "nvd": {
+              "V2Vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+              "V2Score": 6.5,
+              "V3Score": 7.2
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2021-23337",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf",
+            "https://github.com/advisories/GHSA-35jh-r3h4-6jhm",
+            "https://github.com/lodash/lodash",
+            "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js",
+            "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js#L14851",
+            "https://github.com/lodash/lodash/blob/ddfd9b11a0126db2302cb70ec9973b66baec0975/lodash.js%23L14851",
+            "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+            "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2021-23337.yml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+            "https://security.netapp.com/advisory/ntap-20210312-0006",
+            "https://security.netapp.com/advisory/ntap-20210312-0006/",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074932",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074930",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074928",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074931",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074929",
+            "https://snyk.io/vuln/SNYK-JS-LODASH-1040724",
+            "https://ubuntu.com/security/notices/USN-8411-1",
+            "https://www.cve.org/CVERecord?id=CVE-2021-23337",
+            "https://www.oracle.com//security-alerts/cpujul2021.html",
+            "https://www.oracle.com/security-alerts/cpujan2022.html",
+            "https://www.oracle.com/security-alerts/cpujul2022.html",
+            "https://www.oracle.com/security-alerts/cpuoct2021.html"
+          ],
+          "PublishedDate": "2021-02-15T13:15:12.56Z",
+          "LastModifiedDate": "2026-10-08T22:17:07.363Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-4800",
+          "VendorIDs": [
+            "GHSA-r5fr-rjxr-66jc"
+          ],
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "4.18.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-4800",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:0747e1b11504e4a56b55cd2762c3089f3f700e750aa6efcbc114c3d3810ae716",
+          "Title": "lodash: lodash: Arbitrary code execution via untrusted input in template imports",
+          "Description": "The fix for CVE-2021-23337 added validation for the variable option in _.template but did not apply the same validation to options.imports key names, and both paths flow into the same Function() constructor sink. When an application passes untrusted input as options.imports key names, an attacker can inject default-parameter expressions that execute arbitrary code at template compilation time. Additionally, _.template uses assignInWith to merge imports, which enumerates inherited properties via for..in, so if Object.prototype has been polluted by another vector the polluted keys are copied into the imports object and passed to Function(). The issue is fixed in 4.18.1 for lodash, lodash-es, lodash-amd, and lodash.template. As a workaround, do not pass untrusted input as key names in options.imports; use only developer-controlled, static key names.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-94"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "ghsa": 3,
+            "nvd": 4,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHBA-2026:21387",
+            "https://access.redhat.com/errata/RHSA-2026:10131",
+            "https://access.redhat.com/errata/RHSA-2026:10175",
+            "https://access.redhat.com/errata/RHSA-2026:10710",
+            "https://access.redhat.com/errata/RHSA-2026:10713",
+            "https://access.redhat.com/errata/RHSA-2026:11454",
+            "https://access.redhat.com/errata/RHSA-2026:11469",
+            "https://access.redhat.com/errata/RHSA-2026:11470",
+            "https://access.redhat.com/errata/RHSA-2026:11471",
+            "https://access.redhat.com/errata/RHSA-2026:11493",
+            "https://access.redhat.com/errata/RHSA-2026:11494",
+            "https://access.redhat.com/errata/RHSA-2026:11495",
+            "https://access.redhat.com/errata/RHSA-2026:11516",
+            "https://access.redhat.com/errata/RHSA-2026:12277",
+            "https://access.redhat.com/errata/RHSA-2026:12279",
+            "https://access.redhat.com/errata/RHSA-2026:13545",
+            "https://access.redhat.com/errata/RHSA-2026:13553",
+            "https://access.redhat.com/errata/RHSA-2026:13571",
+            "https://access.redhat.com/errata/RHSA-2026:13826",
+            "https://access.redhat.com/errata/RHSA-2026:14870",
+            "https://access.redhat.com/errata/RHSA-2026:14871",
+            "https://access.redhat.com/errata/RHSA-2026:16874",
+            "https://access.redhat.com/errata/RHSA-2026:17448",
+            "https://access.redhat.com/errata/RHSA-2026:17468",
+            "https://access.redhat.com/errata/RHSA-2026:17469",
+            "https://access.redhat.com/errata/RHSA-2026:17547",
+            "https://access.redhat.com/errata/RHSA-2026:17549",
+            "https://access.redhat.com/errata/RHSA-2026:17550",
+            "https://access.redhat.com/errata/RHSA-2026:17598",
+            "https://access.redhat.com/errata/RHSA-2026:17789",
+            "https://access.redhat.com/errata/RHSA-2026:19008",
+            "https://access.redhat.com/errata/RHSA-2026:19167",
+            "https://access.redhat.com/errata/RHSA-2026:19409",
+            "https://access.redhat.com/errata/RHSA-2026:19410",
+            "https://access.redhat.com/errata/RHSA-2026:19712",
+            "https://access.redhat.com/errata/RHSA-2026:20041",
+            "https://access.redhat.com/errata/RHSA-2026:20042",
+            "https://access.redhat.com/errata/RHSA-2026:20943",
+            "https://access.redhat.com/errata/RHSA-2026:20946",
+            "https://access.redhat.com/errata/RHSA-2026:21658",
+            "https://access.redhat.com/errata/RHSA-2026:22619",
+            "https://access.redhat.com/errata/RHSA-2026:24331",
+            "https://access.redhat.com/errata/RHSA-2026:24762",
+            "https://access.redhat.com/errata/RHSA-2026:24977",
+            "https://access.redhat.com/errata/RHSA-2026:29795",
+            "https://access.redhat.com/errata/RHSA-2026:34100",
+            "https://access.redhat.com/errata/RHSA-2026:34342",
+            "https://access.redhat.com/errata/RHSA-2026:34608",
+            "https://access.redhat.com/errata/RHSA-2026:36621",
+            "https://access.redhat.com/errata/RHSA-2026:36651",
+            "https://access.redhat.com/errata/RHSA-2026:37186",
+            "https://access.redhat.com/errata/RHSA-2026:40118",
+            "https://access.redhat.com/errata/RHSA-2026:40795",
+            "https://access.redhat.com/errata/RHSA-2026:40945",
+            "https://access.redhat.com/errata/RHSA-2026:40984",
+            "https://access.redhat.com/errata/RHSA-2026:41928",
+            "https://access.redhat.com/errata/RHSA-2026:41941",
+            "https://access.redhat.com/errata/RHSA-2026:41944",
+            "https://access.redhat.com/errata/RHSA-2026:42078",
+            "https://access.redhat.com/errata/RHSA-2026:44235",
+            "https://access.redhat.com/errata/RHSA-2026:48699",
+            "https://access.redhat.com/errata/RHSA-2026:54188",
+            "https://access.redhat.com/errata/RHSA-2026:56789",
+            "https://access.redhat.com/errata/RHSA-2026:56854",
+            "https://access.redhat.com/errata/RHSA-2026:56912",
+            "https://access.redhat.com/errata/RHSA-2026:59833",
+            "https://access.redhat.com/errata/RHSA-2026:60023",
+            "https://access.redhat.com/errata/RHSA-2026:8483",
+            "https://access.redhat.com/errata/RHSA-2026:8484",
+            "https://access.redhat.com/errata/RHSA-2026:8490",
+            "https://access.redhat.com/errata/RHSA-2026:8491",
+            "https://access.redhat.com/errata/RHSA-2026:8493",
+            "https://access.redhat.com/errata/RHSA-2026:8498",
+            "https://access.redhat.com/errata/RHSA-2026:9385",
+            "https://access.redhat.com/errata/RHSA-2026:9742",
+            "https://access.redhat.com/errata/RHSA-2026:97514",
+            "https://access.redhat.com/errata/RHSA-2026:97539",
+            "https://access.redhat.com/security/cve/CVE-2026-4800",
+            "https://advisory.echohq.com/cve/CVE-2026-4800",
+            "https://bugzilla.redhat.com/2453496",
+            "https://bugzilla.redhat.com/2453499",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2453496",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2453499",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2950",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-4800",
+            "https://errata.almalinux.org/9/ALSA-2026-97539.html",
+            "https://errata.rockylinux.org/RLSA-2026:97514",
+            "https://github.com/advisories/GHSA-35jh-r3h4-6jhm",
+            "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+            "https://github.com/lodash/lodash",
+            "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+            "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
+            "https://linux.oracle.com/cve/CVE-2026-4800.html",
+            "https://linux.oracle.com/errata/ELSA-2026-97539.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-4800",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-4800.json",
+            "https://ubuntu.com/security/notices/USN-8411-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-4800"
+          ],
+          "PublishedDate": "2026-03-31T20:16:29.66Z",
+          "LastModifiedDate": "2026-10-15T07:18:00.61Z"
+        },
+        {
+          "VulnerabilityID": "NSWG-ECO-516",
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "\u003e=4.17.19",
+          "Status": "fixed",
+          "SeveritySource": "nodejs-security-wg",
+          "PrimaryURL": "https://www.npmjs.com/advisories/1523",
+          "DataSource": {
+            "ID": "nodejs-security-wg",
+            "Name": "Node.js Ecosystem Security Working Group",
+            "URL": "https://github.com/nodejs/security-wg"
+          },
+          "Fingerprint": "sha256:4d8d5c632ddf5a3d495cf5406586e680b0ae5161860c91d0f72907073871f5e7",
+          "Title": "Allocation of Resources Without Limits or Throttling",
+          "Description": "Prototype pollution attack (lodash)",
+          "Severity": "HIGH",
+          "VendorSeverity": {
+            "nodejs-security-wg": 3
+          },
+          "References": [
+            "https://github.com/lodash/lodash/pull/4759",
+            "https://hackerone.com/reports/712065",
+            "https://www.npmjs.com/advisories/1523"
+          ]
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28500",
+          "VendorIDs": [
+            "GHSA-29mw-wpgm-hmr9"
+          ],
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2020-28500",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:da808289ac4db3ba14b8224d03afe3b8935891cee6703177e04490628f1a66c8",
+          "Title": "nodejs-lodash: ReDoS via the toNumber, trim and trimEnd functions",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+          "Severity": "MEDIUM",
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 2,
+            "redhat": 2,
+            "ruby-advisory-db": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            },
+            "nvd": {
+              "V2Vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V2Score": 5,
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2020-28500",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf",
+            "https://github.com/advisories/GHSA-29mw-wpgm-hmr9",
+            "https://github.com/github/advisory-database/pull/6139",
+            "https://github.com/lodash/lodash",
+            "https://github.com/lodash/lodash/blob/npm/trimEnd.js",
+            "https://github.com/lodash/lodash/blob/npm/trimEnd.js#L8",
+            "https://github.com/lodash/lodash/blob/npm/trimEnd.js%23L8",
+            "https://github.com/lodash/lodash/commit/c4847ebe7d14540bb28a8b932a9ce1b9ecbfee1a",
+            "https://github.com/lodash/lodash/pull/5065",
+            "https://github.com/lodash/lodash/pull/5065/commits/02906b8191d3c100c193fe6f7b27d1c40f200bb7",
+            "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/lodash-rails/CVE-2020-28500.yml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+            "https://security.netapp.com/advisory/ntap-20210312-0006",
+            "https://security.netapp.com/advisory/ntap-20210312-0006/",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGFUJIONWEBJARS-1074896",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-1074894",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1074892",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBLODASH-1074895",
+            "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1074893",
+            "https://snyk.io/vuln/SNYK-JS-LODASH-1018905",
+            "https://ubuntu.com/security/notices/USN-8411-1",
+            "https://www.cve.org/CVERecord?id=CVE-2020-28500",
+            "https://www.oracle.com//security-alerts/cpujul2021.html",
+            "https://www.oracle.com/security-alerts/cpujan2022.html",
+            "https://www.oracle.com/security-alerts/cpujul2022.html",
+            "https://www.oracle.com/security-alerts/cpuoct2021.html"
+          ],
+          "PublishedDate": "2021-02-15T11:15:12.397Z",
+          "LastModifiedDate": "2026-10-08T22:16:59.333Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-13465",
+          "VendorIDs": [
+            "GHSA-xxjr-mmjv-4gpg"
+          ],
+          "PkgID": "lodash@4.17.15",
+          "PkgName": "lodash",
+          "PkgPath": "node_modules/lodash/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.15",
+            "UID": "c77a7cdb5461a8c2"
+          },
+          "InstalledVersion": "4.17.15",
+          "FixedVersion": "4.17.23",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2025-13465",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:3df9f2011c006a7a755ea3646867ed50d69b03c0f14092c00d9f1f89e2609526",
+          "Title": "lodash: prototype pollution in _.unset and _.omit functions",
+          "Description": "The _.unset and _.omit functions in Lodash are vulnerable to prototype pollution. An attacker can pass crafted paths which cause Lodash to delete methods from global prototypes. The issue permits deletion of properties but does not allow overwriting their original behavior. The issue is patched from 4.17.23 to 4.18.0 depending on the package: lodash, lodash-es, and lodash-amd in 4.17.23, and the standalone lodash.unset and lodash.omit packages in 4.18.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "ghsa": 2,
+            "nvd": 2,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:H/SI:H/SA:H/E:P",
+              "V3Score": 6.5,
+              "V40Score": 6.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V3Score": 8.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:11414",
+            "https://access.redhat.com/errata/RHSA-2026:13542",
+            "https://access.redhat.com/errata/RHSA-2026:13548",
+            "https://access.redhat.com/errata/RHSA-2026:13829",
+            "https://access.redhat.com/errata/RHSA-2026:14774",
+            "https://access.redhat.com/errata/RHSA-2026:14870",
+            "https://access.redhat.com/errata/RHSA-2026:14871",
+            "https://access.redhat.com/errata/RHSA-2026:15091",
+            "https://access.redhat.com/errata/RHSA-2026:17469",
+            "https://access.redhat.com/errata/RHSA-2026:1845",
+            "https://access.redhat.com/errata/RHSA-2026:18480",
+            "https://access.redhat.com/errata/RHSA-2026:18868",
+            "https://access.redhat.com/errata/RHSA-2026:19712",
+            "https://access.redhat.com/errata/RHSA-2026:20042",
+            "https://access.redhat.com/errata/RHSA-2026:20088",
+            "https://access.redhat.com/errata/RHSA-2026:2078",
+            "https://access.redhat.com/errata/RHSA-2026:2119",
+            "https://access.redhat.com/errata/RHSA-2026:2145",
+            "https://access.redhat.com/errata/RHSA-2026:2147",
+            "https://access.redhat.com/errata/RHSA-2026:2148",
+            "https://access.redhat.com/errata/RHSA-2026:2149",
+            "https://access.redhat.com/errata/RHSA-2026:21658",
+            "https://access.redhat.com/errata/RHSA-2026:24331",
+            "https://access.redhat.com/errata/RHSA-2026:2438",
+            "https://access.redhat.com/errata/RHSA-2026:2452",
+            "https://access.redhat.com/errata/RHSA-2026:2462",
+            "https://access.redhat.com/errata/RHSA-2026:2465",
+            "https://access.redhat.com/errata/RHSA-2026:2469",
+            "https://access.redhat.com/errata/RHSA-2026:2484",
+            "https://access.redhat.com/errata/RHSA-2026:25089",
+            "https://access.redhat.com/errata/RHSA-2026:2651",
+            "https://access.redhat.com/errata/RHSA-2026:2661",
+            "https://access.redhat.com/errata/RHSA-2026:2672",
+            "https://access.redhat.com/errata/RHSA-2026:2675",
+            "https://access.redhat.com/errata/RHSA-2026:2694",
+            "https://access.redhat.com/errata/RHSA-2026:2816",
+            "https://access.redhat.com/errata/RHSA-2026:2817",
+            "https://access.redhat.com/errata/RHSA-2026:2818",
+            "https://access.redhat.com/errata/RHSA-2026:2819",
+            "https://access.redhat.com/errata/RHSA-2026:2900",
+            "https://access.redhat.com/errata/RHSA-2026:2926",
+            "https://access.redhat.com/errata/RHSA-2026:2984",
+            "https://access.redhat.com/errata/RHSA-2026:2990",
+            "https://access.redhat.com/errata/RHSA-2026:3087",
+            "https://access.redhat.com/errata/RHSA-2026:33154",
+            "https://access.redhat.com/errata/RHSA-2026:33371",
+            "https://access.redhat.com/errata/RHSA-2026:34100",
+            "https://access.redhat.com/errata/RHSA-2026:3422",
+            "https://access.redhat.com/errata/RHSA-2026:34608",
+            "https://access.redhat.com/errata/RHSA-2026:36651",
+            "https://access.redhat.com/errata/RHSA-2026:36882",
+            "https://access.redhat.com/errata/RHSA-2026:3710",
+            "https://access.redhat.com/errata/RHSA-2026:3782",
+            "https://access.redhat.com/errata/RHSA-2026:3825",
+            "https://access.redhat.com/errata/RHSA-2026:3869",
+            "https://access.redhat.com/errata/RHSA-2026:3870",
+            "https://access.redhat.com/errata/RHSA-2026:3874",
+            "https://access.redhat.com/errata/RHSA-2026:3884",
+            "https://access.redhat.com/errata/RHSA-2026:3958",
+            "https://access.redhat.com/errata/RHSA-2026:3960",
+            "https://access.redhat.com/errata/RHSA-2026:3962",
+            "https://access.redhat.com/errata/RHSA-2026:40118",
+            "https://access.redhat.com/errata/RHSA-2026:40138",
+            "https://access.redhat.com/errata/RHSA-2026:40945",
+            "https://access.redhat.com/errata/RHSA-2026:40984",
+            "https://access.redhat.com/errata/RHSA-2026:41064",
+            "https://access.redhat.com/errata/RHSA-2026:41928",
+            "https://access.redhat.com/errata/RHSA-2026:41941",
+            "https://access.redhat.com/errata/RHSA-2026:41944",
+            "https://access.redhat.com/errata/RHSA-2026:4423",
+            "https://access.redhat.com/errata/RHSA-2026:4466",
+            "https://access.redhat.com/errata/RHSA-2026:4467",
+            "https://access.redhat.com/errata/RHSA-2026:4630",
+            "https://access.redhat.com/errata/RHSA-2026:4782",
+            "https://access.redhat.com/errata/RHSA-2026:5633",
+            "https://access.redhat.com/errata/RHSA-2026:5636",
+            "https://access.redhat.com/errata/RHSA-2026:57487",
+            "https://access.redhat.com/errata/RHSA-2026:6192",
+            "https://access.redhat.com/errata/RHSA-2026:6288",
+            "https://access.redhat.com/errata/RHSA-2026:6497",
+            "https://access.redhat.com/errata/RHSA-2026:6567",
+            "https://access.redhat.com/errata/RHSA-2026:8218",
+            "https://access.redhat.com/errata/RHSA-2026:8229",
+            "https://access.redhat.com/errata/RHSA-2026:9848",
+            "https://access.redhat.com/security/cve/CVE-2025-13465",
+            "https://advisory.echohq.com/cve/CVE-2025-13465",
+            "https://bugzilla.redhat.com/2431740",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2425946",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2430538",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2431036",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2431740",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2433645",
+            "https://cert-portal.siemens.com/productcert/html/ssa-253495.html",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-13465",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-15284",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-23745",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-23950",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-24842",
+            "https://errata.almalinux.org/9/ALSA-2026-2452.html",
+            "https://errata.rockylinux.org/RLSA-2026:18868",
+            "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+            "https://github.com/lodash/lodash",
+            "https://github.com/lodash/lodash/commit/edadd452146f7e4bad4ea684e955708931d84d81",
+            "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
+            "https://linux.oracle.com/cve/CVE-2025-13465.html",
+            "https://linux.oracle.com/errata/ELSA-2026-2452.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-13465",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-13465.json",
+            "https://ubuntu.com/security/notices/USN-8411-1",
+            "https://www.cve.org/CVERecord?id=CVE-2025-13465"
+          ],
+          "PublishedDate": "2026-01-21T20:16:05.25Z",
+          "LastModifiedDate": "2026-10-15T07:17:53.62Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-44906",
+          "VendorIDs": [
+            "GHSA-xvch-5gv4-984h"
+          ],
+          "PkgID": "minimist@1.2.5",
+          "PkgName": "minimist",
+          "PkgPath": "node_modules/minimist/package.json",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/minimist@1.2.5",
+            "UID": "b7b5827ad04d3074"
+          },
+          "InstalledVersion": "1.2.5",
+          "FixedVersion": "1.2.6, 0.2.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2021-44906",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:05dd2842db277585aaf5a5616197a9e4af1a4d8a85bf2ea6b6a0e3ee6ab0ab64",
+          "Title": "minimist: prototype pollution",
+          "Description": "Minimist \u003c=1.2.5 is vulnerable to Prototype Pollution via file index.js, function setKey() (lines 69-95).",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "ghsa": 4,
+            "nvd": 4,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "nvd": {
+              "V2Vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V2Score": 7.5,
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 3.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2023:0321",
+            "https://access.redhat.com/security/cve/CVE-2021-44906",
+            "https://bugzilla.redhat.com/2066009",
+            "https://bugzilla.redhat.com/2130518",
+            "https://bugzilla.redhat.com/2134609",
+            "https://bugzilla.redhat.com/2140911",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2066009",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2130518",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2134609",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2140911",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2142808",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44906",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-3517",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-35256",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-43548",
+            "https://errata.almalinux.org/9/ALSA-2023-0321.html",
+            "https://errata.rockylinux.org/RLSA-2023:0321",
+            "https://github.com/Marynk/JavaScript-vulnerability-detection/blob/main/minimist%20PoC.zip",
+            "https://github.com/advisories/GHSA-xvch-5gv4-984h",
+            "https://github.com/minimistjs/minimist/commit/34e20b8461118608703d6485326abbb8e35e1703",
+            "https://github.com/minimistjs/minimist/commit/bc8ecee43875261f4f17eb20b1243d3ed15e70eb",
+            "https://github.com/minimistjs/minimist/commit/c2b981977fa834b223b408cfb860f933c9811e4d",
+            "https://github.com/minimistjs/minimist/commit/ef9153fc52b6cea0744b2239921c5dcae4697f11",
+            "https://github.com/minimistjs/minimist/commits/v0.2.4",
+            "https://github.com/minimistjs/minimist/issues/11",
+            "https://github.com/minimistjs/minimist/pull/24",
+            "https://github.com/substack/minimist",
+            "https://github.com/substack/minimist/blob/master/index.js#L69",
+            "https://github.com/substack/minimist/issues/164",
+            "https://linux.oracle.com/cve/CVE-2021-44906.html",
+            "https://linux.oracle.com/errata/ELSA-2023-0321.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2021-44906",
+            "https://security.netapp.com/advisory/ntap-20240621-0006",
+            "https://security.netapp.com/advisory/ntap-20240621-0006/",
+            "https://snyk.io/vuln/SNYK-JS-MINIMIST-559764",
+            "https://stackoverflow.com/questions/8588563/adding-custom-properties-to-a-function/20278068#20278068",
+            "https://www.cve.org/CVERecord?id=CVE-2021-44906"
+          ],
+          "PublishedDate": "2022-03-17T16:15:07.51Z",
+          "LastModifiedDate": "2026-10-08T21:17:42.2Z"
+        }
+      ]
+    }
+  ]
+}

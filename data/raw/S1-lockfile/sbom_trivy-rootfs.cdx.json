@@ -1,0 +1,87 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:e5829c2b-b2da-4b99-8e06-ffdb7a004f40",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T18:13:57+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "bc968289-d045-45ad-bc90-bbe5bd6856f6",
+      "type": "application",
+      "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S1-lockfile",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:npm/pedidos-api@1.0.0",
+      "type": "library",
+      "name": "pedidos-api",
+      "version": "1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "d281e89b776cc7f230bba9287cd6ae0e018fa87c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/pedidos-api@1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:FilePath",
+          "value": "package.json"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pedidos-api@1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "node-pkg"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "file-content:sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "bc968289-d045-45ad-bc90-bbe5bd6856f6",
+      "dependsOn": [
+        "pkg:npm/pedidos-api@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/pedidos-api@1.0.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

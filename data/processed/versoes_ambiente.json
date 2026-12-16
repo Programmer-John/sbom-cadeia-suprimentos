@@ -1,0 +1,13 @@
+{
+  "data_execucao": "2026-12-16T15:13:31",
+  "so": "Windows 11 (AMD64)",
+  "python": "3.13.7",
+  "node": "v18.15.0",
+  "syft": "1.57.2",
+  "grype": "0.122.1",
+  "trivy": "0.77.0",
+  "osv-scanner": "2.7.1",
+  "grype_db_construido_em": "2026-12-16T06:19:50Z",
+  "trivy_db_atualizado_em": "2026-12-16T13:30:35.417983816Z",
+  "osv_db_baixado_em": "2026-12-16T14:34:09"
+}

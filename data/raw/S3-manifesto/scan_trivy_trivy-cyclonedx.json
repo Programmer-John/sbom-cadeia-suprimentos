@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2801d-ba77-7657-9851-0f89a8b84173",
+  "CreatedAt": "2026-12-16T15:29:21.6554156-03:00",
+  "ArtifactName": "C:\\Users\\John Farias\\Documents\\sbom-cadeia-suprimentos\\data\\raw\\S3-manifesto\\sbom_trivy.cdx.json",
+  "ArtifactType": "cyclonedx"
+}

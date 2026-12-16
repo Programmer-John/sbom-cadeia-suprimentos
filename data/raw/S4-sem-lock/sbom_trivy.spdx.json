@@ -1,0 +1,40 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S4-sem-lock",
+  "documentNamespace": "http://trivy.dev/filesystem/C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S4-sem-lock-a5a8b448-d222-4a52-829a-1c525ddab1bf",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.77.0"
+    ],
+    "created": "2026-12-16T18:32:52Z"
+  },
+  "packages": [
+    {
+      "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S4-sem-lock",
+      "SPDXID": "SPDXRef-Filesystem-829f46a2bff3a04",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:32:52Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Filesystem-829f46a2bff3a04",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

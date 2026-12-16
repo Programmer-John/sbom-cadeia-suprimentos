@@ -1,0 +1,42 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:babec7be-5189-4bde-96e4-dcc09bb325d6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T18:32:51+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "6f57ddfe-198b-45a5-a611-d6df66349451",
+      "type": "application",
+      "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S4-sem-lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "6f57ddfe-198b-45a5-a611-d6df66349451",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

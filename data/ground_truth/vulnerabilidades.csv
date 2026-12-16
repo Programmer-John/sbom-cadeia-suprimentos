@@ -1,0 +1,10 @@
+pacote,versao,ghsa,cves,severidade,faixa_afetada,titulo,plantada
+jsonwebtoken,8.5.1,GHSA-8cf7-32gw-wr33,CVE-2022-23539,high,<=8.5.1,jsonwebtoken unrestricted key type could lead to legacy keys usage ,sim
+jsonwebtoken,8.5.1,GHSA-hjrf-2m68-5959,CVE-2022-23541,moderate,<=8.5.1,jsonwebtoken's insecure implementation of key retrieval function could lead to Forgeable Public/Private Tokens from RSA to HMAC,sim
+jsonwebtoken,8.5.1,GHSA-qwph-4952-7xr6,CVE-2022-23540,moderate,<9.0.0,jsonwebtoken vulnerable to signature validation bypass due to insecure default algorithm in jwt.verify(),sim
+lodash,4.17.15,GHSA-35jh-r3h4-6jhm,CVE-2021-23337,high,<4.17.21,Command Injection in lodash,sim
+lodash,4.17.15,GHSA-p6mc-m468-83gw,CVE-2020-8203,high,>=3.7.0 <4.17.19,Prototype Pollution in lodash,sim
+lodash,4.17.15,GHSA-29mw-wpgm-hmr9,CVE-2020-28500,moderate,>=4.0.0 <4.17.21,Regular Expression Denial of Service (ReDoS) in lodash,sim
+lodash,4.17.15,GHSA-r5fr-rjxr-66jc,CVE-2026-4800,high,>=4.0.0 <=4.17.23,lodash vulnerable to Code Injection via `_.template` imports key names,sim
+lodash,4.17.15,GHSA-xxjr-mmjv-4gpg,CVE-2025-13465,moderate,>=4.0.0 <=4.17.22,"Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",sim
+minimist,1.2.5,GHSA-xvch-5gv4-984h,CVE-2021-44906,critical,>=1.0.0 <1.2.6,Prototype Pollution in minimist,sim

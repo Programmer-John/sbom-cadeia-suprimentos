@@ -1,0 +1,40 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto",
+  "documentNamespace": "http://trivy.dev/filesystem/C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto-afc08d47-551c-4237-b1a7-0ace0dd8567b",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.77.0"
+    ],
+    "created": "2026-12-16T18:27:54Z"
+  },
+  "packages": [
+    {
+      "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto",
+      "SPDXID": "SPDXRef-Filesystem-556a68352014500",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:27:54Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Filesystem-556a68352014500",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2801d-b2fd-7eb1-95ad-541d5ad18026",
+  "CreatedAt": "2026-12-16T15:29:19.7419629-03:00",
+  "ArtifactName": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto",
+  "ArtifactType": "filesystem"
+}

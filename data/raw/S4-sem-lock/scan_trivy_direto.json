@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a28022-1a1c-7e5a-81b7-5df5f65e48ad",
+  "CreatedAt": "2026-12-16T15:34:08.2849406-03:00",
+  "ArtifactName": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S4-sem-lock",
+  "ArtifactType": "filesystem"
+}

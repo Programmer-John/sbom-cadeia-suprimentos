@@ -1,0 +1,104 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto",
+  "documentNamespace": "http://trivy.dev/filesystem/C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto-8b79dc4d-0dab-4ddd-8f85-981b4936e53c",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.77.0"
+    ],
+    "created": "2026-12-16T18:27:55Z"
+  },
+  "packages": [
+    {
+      "name": "pedidos-api",
+      "SPDXID": "SPDXRef-Package-b0fa2464e1d581f5",
+      "versionInfo": "1.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "5e6bb48d4e2a3a178ddade8f640c3cd574fdd90c"
+      },
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/pedidos-api@1.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:27:55Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pedidos-api@1.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:27:55Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: node-pkg"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:27:55Z",
+          "annotationType": "OTHER",
+          "comment": "SourcedDigest: file-content:sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c"
+        }
+      ]
+    },
+    {
+      "name": "C:/Users/John Farias/Documents/sbom-cadeia-suprimentos/work/S3-manifesto",
+      "SPDXID": "SPDXRef-Filesystem-556a68352014500",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-16T18:27:55Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "fileName": "package.json",
+      "SPDXID": "SPDXRef-File-cb9a30c42d48ff25",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d281e89b776cc7f230bba9287cd6ae0e018fa87c"
+        }
+      ],
+      "copyrightText": ""
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Filesystem-556a68352014500",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-556a68352014500",
+      "relatedSpdxElement": "SPDXRef-Package-b0fa2464e1d581f5",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b0fa2464e1d581f5",
+      "relatedSpdxElement": "SPDXRef-File-cb9a30c42d48ff25",
+      "relationshipType": "CONTAINS"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2801d-bbf5-7eea-b2fd-f2b4b2126d9a",
+  "CreatedAt": "2026-12-16T15:29:22.0379775-03:00",
+  "ArtifactName": "C:\\Users\\John Farias\\Documents\\sbom-cadeia-suprimentos\\data\\raw\\S3-manifesto\\sbom_trivy.spdx.json",
+  "ArtifactType": "spdx"
+}

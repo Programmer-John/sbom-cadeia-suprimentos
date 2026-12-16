@@ -1,0 +1,39 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a28010-c902-7f0a-9610-a90ecc12d8e0",
+  "CreatedAt": "2026-12-16T15:15:13.4109856-03:00",
+  "ArtifactName": "C:\\Users\\John Farias\\Documents\\sbom-cadeia-suprimentos\\data\\raw\\S1-lockfile\\sbom_trivy-rootfs.spdx.json",
+  "ArtifactType": "spdx",
+  "Results": [
+    {
+      "Target": "Node.js",
+      "Class": "lang-pkgs",
+      "Type": "node-pkg",
+      "Packages": [
+        {
+          "ID": "pedidos-api@1.0.0",
+          "Name": "pedidos-api",
+          "Identifier": {
+            "PURL": "pkg:npm/pedidos-api@1.0.0",
+            "UID": "16227815d868f8c"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "FilePath": "package.json",
+          "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+          "Digests": [
+            {
+              "Digest": "sha1:d281e89b776cc7f230bba9287cd6ae0e018fa87c",
+              "Source": "file-content"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
