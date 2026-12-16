@@ -1,0 +1,25 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Cenário & Gerador & Comp. & VP & Ausentes & Extras & Tempo (s) \\
+\midrule
+S1-lockfile & Syft (dir) & 112 & 111 & 0 & 1 & 0.97 \\
+ & Syft (img) & 1 & 0 & 111 & 1 & 0.93 \\
+ & Trivy (fs) & 111 & 111 & 0 & 0 & 0.13 \\
+ & Trivy (rootfs) & 1 & 0 & 111 & 1 & 0.12 \\
+\midrule
+S2-instalado & Syft (dir) & 112 & 111 & 0 & 1 & 1.53 \\
+ & Syft (img) & 113 & 111 & 0 & 2 & 1.51 \\
+ & Trivy (fs) & 111 & 111 & 0 & 0 & 0.21 \\
+ & Trivy (rootfs) & 113 & 111 & 0 & 2 & 0.19 \\
+\midrule
+S3-manifesto & Syft (dir) & 0 & 0 & 111 & 0 & 1.08 \\
+ & Syft (img) & 1 & 0 & 111 & 1 & 1.22 \\
+ & Trivy (fs) & 0 & 0 & 111 & 0 & 0.16 \\
+ & Trivy (rootfs) & 1 & 0 & 111 & 1 & 0.14 \\
+\midrule
+S4-sem-lock & Syft (dir) & 0 & 0 & 111 & 0 & 2.00 \\
+ & Syft (img) & 113 & 111 & 0 & 2 & 1.71 \\
+ & Trivy (fs) & 0 & 0 & 111 & 0 & 0.21 \\
+ & Trivy (rootfs) & 113 & 111 & 0 & 2 & 0.19 \\
+\bottomrule
+\end{tabular}

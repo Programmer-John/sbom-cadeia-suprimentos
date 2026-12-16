@@ -1,0 +1,19 @@
+\begin{abstract}
+Software Bills of Materials (SBOMs) promise visibility into the software supply chain, but only if they are
+complete. We built a Node.js application with 113 packages and nine known vulnerabilities and evaluated 108
+configurations: four artifact types, Syft and Trivy in two cataloging modes, CycloneDX and SPDX, and the Grype, Trivy
+and OSV-Scanner vulnerability scanners. With a lockfile, every SBOM covered 100\% of the components, all scanners
+found 9/9 vulnerabilities and the SBOM pipeline added at most 1.4\,s. Without a lockfile, or with a cataloging mode
+unsuited to the artifact, the SBOMs were empty and every scanner silently reported no vulnerabilities. The weak link is
+the artifact, not the scanner.
+\end{abstract}
+
+\begin{resumo}
+O \emph{Software Bill of Materials} (SBOM) promete visibilidade sobre a cadeia de suprimentos de software, mas só
+quando está completo. Construímos uma aplicação Node.js com 113 pacotes e nove vulnerabilidades conhecidas e
+avaliamos 108 configurações: quatro tipos de artefato, Syft e Trivy em dois modos de catalogação, CycloneDX e SPDX, e
+os scanners Grype, Trivy e OSV-Scanner. Com lockfile, todos os SBOMs cobriram 100\% dos componentes, os scanners
+detectaram 9/9 vulnerabilidades e o pipeline via SBOM custou no máximo 1,4\,s a mais. Sem lockfile, ou com modo de
+catalogação inadequado, os SBOMs ficaram vazios e todos os scanners relataram, sem erro, ausência de
+vulnerabilidades. O elo fraco é o artefato, não o scanner.
+\end{resumo}

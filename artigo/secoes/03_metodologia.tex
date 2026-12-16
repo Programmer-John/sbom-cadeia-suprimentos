@@ -1,0 +1,65 @@
+\section{Metodologia}
+\label{sec:metodologia}
+
+O estudo é uma prova de conceito experimental, controlada e reprodutível. A Figura~\ref{fig:arquitetura} resume o
+pipeline. Todo o experimento roda com um único comando (\texttt{python poc/run\_experiment.py}), e o código, os dados
+brutos e os logs estão no repositório do projeto.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{arquitetura.pdf}
+\caption{Arquitetura da prova de conceito: quatro cenários de artefato alimentam dois geradores (em dois modos e
+dois formatos) e três scanners; as métricas são calculadas contra uma verdade de referência independente.}
+\label{fig:arquitetura}
+\end{figure}
+
+\subsection{Aplicação-alvo e verdade de referência}
+
+A aplicação-alvo é uma API de pedidos em Node.js/Express com 15 dependências diretas em versões exatas. Doze delas
+estão em versões sem advisories conhecidos na data do experimento, e três estão propositalmente em versões vulneráveis:
+\texttt{lodash@4.17.15}, \texttt{minimist@1.2.5} e \texttt{jsonwebtoken@8.5.1}. O \texttt{package-lock.json} tem 113
+entradas, correspondentes a 111 pares (nome, versão) distintos; essa é a \textbf{verdade de referência de componentes}.
+
+A \textbf{verdade de referência de vulnerabilidades} vem do \texttt{npm audit}, que consulta o GitHub Advisory
+Database (GHSA) e aplica a semântica semver do próprio npm. Por isso ela é independente dos três scanners avaliados.
+Os aliases CVE foram obtidos na API do OSV.dev, e cada faixa afetada foi conferida manualmente. O resultado são
+\textbf{nove vulnerabilidades}: cinco no lodash (CVE-2020-8203, CVE-2020-28500, CVE-2021-23337, CVE-2025-13465 e
+CVE-2026-4800), três no jsonwebtoken (CVE-2022-23539, CVE-2022-23540 e CVE-2022-23541) e uma no minimist
+(CVE-2021-44906, crítica).
+
+\subsection{Cenários, geradores e scanners}
+
+O mesmo projeto foi empacotado em quatro \textbf{cenários de artefato}, que representam situações comuns:
+\textbf{S1-lockfile} (\texttt{package.json} + \texttt{package-lock.json}, como em um repositório de código);
+\textbf{S2-instalado} (S1 + \texttt{node\_modules} via \texttt{npm ci}, como em um job de CI);
+\textbf{S3-manifesto} (apenas \texttt{package.json}, como em repositórios que não versionam o lockfile); e
+\textbf{S4-sem-lock} (\texttt{node\_modules} sem nenhum lockfile, como em camadas de contêiner ``achatadas'').
+
+Os SBOMs foram gerados com Syft~1.57.2 e Trivy~0.77.0, cada um em dois \textbf{modos de catalogação}. O modo padrão
+para diretórios (\texttt{syft dir:} e \texttt{trivy fs}) lê arquivos de lock. O modo ``artefato instalado''
+(\texttt{syft -{}-override-default-catalogers image} e \texttt{trivy rootfs}) lê os \texttt{package.json} dentro de
+\texttt{node\_modules}. Cada modo gerou saídas em CycloneDX e em SPDX, o que dá oito SBOMs por cenário. A detecção
+usou Grype~0.122.1, Trivy~0.77.0 e OSV-Scanner~2.7.1 em duas formas: (a) varredura direta do diretório, que serve de
+linha de base, e (b) varredura de cada um dos oito SBOMs. São 27 configurações por cenário e 108 no total. As três
+bases de vulnerabilidades foram baixadas uma vez e usadas em modo local durante a medição: a base do Grype foi gerada em
+16/12/2026, e a do Trivy e o pacote offline do OSV para npm foram baixados no mesmo dia. Assim, a rede não interfere
+no tempo medido, e todas as ferramentas veem um retrato contemporâneo das vulnerabilidades.
+
+\subsection{Métricas e procedimento}
+
+Cada achado foi normalizado para a chave (pacote, versão, GHSA); IDs CVE foram mapeados para GHSA pelos aliases.
+Para os componentes, medimos o número de pares npm distintos no SBOM (extraídos via PURL), a cobertura
+$|\mathit{SBOM}\cap\mathit{lock}|/|\mathit{lock}|$ e o índice de Jaccard. Para as vulnerabilidades, medimos verdadeiros
+positivos (VP), falsos positivos (FP), falsos negativos (FN), precisão e revocação; a revocação é a métrica principal,
+porque cada FN é uma vulnerabilidade real escondida do mantenedor. O \textbf{tempo extra} de uma configuração via
+SBOM é $t_{\mathrm{gera}} + t_{\mathrm{varre\_sbom}} - t_{\mathrm{varre\_direto}}$, calculado para o mesmo scanner.
+Cada geração e cada varredura foi executada três vezes, e reportamos a mediana do tempo. Os experimentos rodaram em um notebook com Windows~11, Python~3.13 e Node.js~18.
+
+As hipóteses, definidas antes da execução, foram: \textbf{H1}, com lockfile os geradores cobrem pelo menos 95\% dos
+componentes, e sem lockfile a cobertura cai no modo padrão; \textbf{H2}, com um SBOM completo os três scanners têm
+revocação $\geq 0{,}9$; e \textbf{H3}, o tempo extra do pipeline via SBOM é menor que 2\,s.
+
+\textbf{Escopo e modelo de ameaça.} O adversário explora vulnerabilidades \emph{conhecidas} em dependências diretas ou
+transitivas. A ameaça central ao defensor é o \emph{ponto cego silencioso}: um SBOM incompleto que o scanner aceita sem
+erro e que produz um relatório limpo. Ficam fora do escopo os pacotes maliciosos sem advisory, a adulteração do SBOM,
+os ataques de confusão de parser~\cite{Yu2024Correctness}, a análise de alcançabilidade e as imagens de contêiner.

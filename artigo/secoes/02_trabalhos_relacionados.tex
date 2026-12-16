@@ -1,0 +1,54 @@
+\section{Trabalhos Relacionados}
+\label{sec:relacionados}
+
+Os trabalhos recentes sobre SBOM se organizam em três frentes, sintetizadas na Tabela~\ref{tab:relacionados}.
+
+\textbf{Qualidade dos geradores.} Rabbi et al. compararam ORT, cyclonedx-node-module, Syft e cdxgen em
+50 projetos npm, usando o \texttt{npm list} como referência~\cite{Rabbi2024npm}. Os autores observaram grande variação
+na extração de componentes (revocação de nomes de 85,7\% para o Syft e de 97,5\% para o cdxgen) e casos com SBOM vazio.
+Yu et al. fizeram uma análise diferencial de Trivy, Syft, sbom-tool e GitHub Dependency Graph em
+7.876 repositórios~\cite{Yu2024Correctness}. Encontraram SBOMs inconsistentes, cerca de 17\% de duplicatas em
+JavaScript e um dado decisivo para este trabalho: Trivy e Syft não extraem dependências de um \texttt{package.json}
+isolado, embora 47\% dos repositórios JavaScript analisados não tenham lockfile. Do ponto de vista dos usuários,
+Stalnaker et al. apontam deficiências das ferramentas e a verificação do SBOM como desafios
+centrais~\cite{Stalnaker2024BOMs}. Nocera et al. mostram que a adoção em projetos abertos ainda é
+baixa e que muitos SBOMs publicados são incompletos~\cite{Nocera2025Adoption}.
+
+\textbf{Efeito do SBOM na detecção.} O'Donoghue et al. geraram SBOMs com Syft e Trivy, em CycloneDX e
+SPDX, para 2.313 imagens Docker e os analisaram com Trivy, Grype e CVE-bin-tool~\cite{ODonoghue2024Impacts}. Com o
+Grype como analisador, apenas 2\% dos SBOMs produziram a mesma contagem de vulnerabilidades ao trocar o gerador; o
+formato teve efeito pequeno. Os mesmos autores mostraram que o gerador também altera a conformidade com os elementos
+mínimos da NTIA~\cite{ManziMuneza2025NTIA}. Benedetti et al. foram os primeiros a usar uma verdade de
+referência (instalação em \emph{venv} + \texttt{pip-audit}) em 1.000 pacotes PyPI~\cite{Benedetti2025Python}. Com o
+Grype, a revocação ficou entre 14\% e 21\% para os geradores existentes, porque em média 75\% das dependências
+listadas não eram de fato instaladas.
+
+\textbf{Variabilidade entre scanners.} Nemoto et al. fixaram o SBOM e compararam Grype, Trivy e
+OSV-Scanner em cinco sistemas~\cite{Nemoto2026Variability}. No caso mais assimétrico, 77,1\% dos CVEs graves foram
+reportados por apenas um scanner, inclusive vulnerabilidades do catálogo KEV.
+
+\textbf{Lacuna.} Esses estudos usam corpora grandes e medem discordância; só um usa verdade de referência, e em
+Python. Nenhum isola o \emph{tipo de artefato} que alimenta o gerador ou o \emph{modo de catalogação}, e nenhum mede o
+\emph{tempo extra} do pipeline. Este trabalho cobre esses três pontos em npm, com vulnerabilidades plantadas e
+conhecidas.
+
+\begin{table}[ht]
+\centering
+\caption{Comparação dos trabalhos relacionados com este estudo.}
+\label{tab:relacionados}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.3cm}>{\centering\arraybackslash}p{1.3cm}>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.3cm}}
+\toprule
+\textbf{Trabalho} & \textbf{Corpus} & \textbf{Geradores} & \textbf{Scanners} & \textbf{Verdade de ref.} & \textbf{Tempo} & \textbf{Tipo de artefato} \\
+\midrule
+Rabbi et al. (2024) & npm, 50 projetos & ORT, cnn, Syft, cdxgen & -- & Sim & Não & Não \\
+Yu et al. (2024) & 7.876 repos & Syft, Trivy, sbom-tool, GitHub DG & -- & Parcial & Não & Parcial \\
+O'Donoghue et al. (2024) & Docker, 2.313 & Syft, Trivy & Grype, Trivy, CVE-bin-tool & Não & Não & Não \\
+Benedetti et al. (2025) & PyPI, 1.000 & 5 geradores & Grype & Sim & Não & Não \\
+Nemoto et al. (2026) & 5 sistemas & (SBOM fixo) & Grype, Trivy, OSV & União & Não & Não \\
+\midrule
+\textbf{Este trabalho} & npm, 1 app (113 pacotes) & Syft (dir/img), Trivy (fs/rootfs) & Grype, Trivy, OSV & Sim & Sim & Sim (4) \\
+\bottomrule
+\end{tabular}
+\end{table}

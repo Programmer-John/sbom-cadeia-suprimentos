@@ -12,7 +12,7 @@
 | Paulo Cardoso | Desenvolvimento | Execução dos scanners, métricas, tabelas e gráficos |
 | Jefferson Alves | Desenvolvimento | Código, geração de SBOMs, scripts e reprodutibilidade no GitHub |
 | Vinícius Mendes | Desenvolvimento | Metodologia, ameaças à validade, referências e DOIs |
-| Sávio | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
+| Sávio Vinícius | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
 
 
 ## Contexto

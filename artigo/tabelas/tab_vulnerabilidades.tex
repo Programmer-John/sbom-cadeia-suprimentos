@@ -1,0 +1,24 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+Scanner & Entrada & \multicolumn{4}{c}{VP (de 9) por cenário} & FP & Extra (s) \\
+ & & S1 & S2 & S3 & S4 & (S1) & (S2) \\
+\midrule
+Grype & direto & 9 & 9 & 0 & 0 & 0 & +0.00 \\
+ & via Syft (dir) & 9 & 9 & 0 & 0 & 0 & +1.41 \\
+ & via Syft (img) & 0 & 9 & 0 & 9 & 0 & +1.38 \\
+ & via Trivy (fs) & 9 & 9 & 0 & 0 & 0 & -0.02 \\
+ & via Trivy (rootfs) & 0 & 9 & 0 & 9 & 0 & -0.15 \\
+\midrule
+Trivy & direto & 9 & 9 & 0 & 0 & 1 & +0.00 \\
+ & via Syft (dir) & 9 & 9 & 0 & 0 & 1 & +1.43 \\
+ & via Syft (img) & 0 & 9 & 0 & 9 & 0 & +1.41 \\
+ & via Trivy (fs) & 9 & 9 & 0 & 0 & 1 & +0.12 \\
+ & via Trivy (rootfs) & 0 & 9 & 0 & 9 & 0 & +0.09 \\
+\midrule
+OSV-Scanner & direto & 9 & 9 & 0 & 0 & 0 & +0.00 \\
+ & via Syft (dir) & 9 & 9 & 0 & 0 & 0 & +1.34 \\
+ & via Syft (img) & 0 & 9 & 0 & 9 & 0 & +1.30 \\
+ & via Trivy (fs) & 9 & 9 & 0 & 0 & 0 & -0.05 \\
+ & via Trivy (rootfs) & 0 & 9 & 0 & 9 & 0 & -0.14 \\
+\bottomrule
+\end{tabular}
