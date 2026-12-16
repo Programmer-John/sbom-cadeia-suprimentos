@@ -1,0 +1,133 @@
+% =====================================================================
+% Referências do projeto "Cadeia de suprimentos de software e SBOM"
+% Todos os DOIs abaixo foram conferidos em https://doi.org/ e na API do
+% Crossref em 16/12/2026 (ver references/verificacao_doi.md).
+% Os metadados foram obtidos por negociação de conteúdo no doi.org
+% (Accept: application/x-bibtex) e normalizados à mão.
+% =====================================================================
+
+% ---------------- Os 5 artigos centrais (2024-2026) ----------------
+
+@inproceedings{Rabbi2024npm,
+  author    = {Rabbi, Md Fazle and Champa, Arifa Islam and Nachuma, Costain and Zibran, Minhaz Fahim},
+  title     = {{SBOM} Generation Tools Under Microscope: A Focus on The npm Ecosystem},
+  booktitle = {Proceedings of the 39th ACM/SIGAPP Symposium on Applied Computing (SAC '24)},
+  publisher = {ACM},
+  year      = {2024},
+  pages     = {1233--1241},
+  doi       = {10.1145/3605098.3635927}
+}
+
+@inproceedings{Yu2024Correctness,
+  author    = {Yu, Sheng and Song, Wei and Hu, Xunchao and Yin, Heng},
+  title     = {On the Correctness of Metadata-Based {SBOM} Generation: A Differential Analysis Approach},
+  booktitle = {54th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)},
+  publisher = {IEEE},
+  year      = {2024},
+  pages     = {29--36},
+  doi       = {10.1109/DSN58291.2024.00018}
+}
+
+@inproceedings{ODonoghue2024Impacts,
+  author    = {O'Donoghue, Eric and Boles, Brittany and Izurieta, Clemente and Reinhold, Ann Marie},
+  title     = {Impacts of Software Bill of Materials ({SBOM}) Generation on Vulnerability Detection},
+  booktitle = {Proceedings of the 2024 Workshop on Software Supply Chain Offensive Research and Ecosystem Defenses (SCORED '24)},
+  publisher = {ACM},
+  year      = {2024},
+  pages     = {67--76},
+  doi       = {10.1145/3689944.3696164}
+}
+
+@incollection{Benedetti2025Python,
+  author    = {Benedetti, Giacomo and Cofano, Serena and Brighente, Alessandro and Conti, Mauro},
+  title     = {The Impact of {SBOM} Generators on Vulnerability Assessment in {Python}: A Comparison and a Novel Approach},
+  booktitle = {Applied Cryptography and Network Security Workshops (ACNS 2025)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer Nature Switzerland},
+  year      = {2025},
+  pages     = {487--509},
+  doi       = {10.1007/978-3-031-95764-2_19}
+}
+
+@inproceedings{Nemoto2026Variability,
+  author    = {Nemoto, Kanako and Kawai, Karen and Okada, Satoshi and Watarai, Koki and Mitsunaga, Takuho},
+  title     = {Characterizing Scanner Variability in {SBOM}-Based Vulnerability Triage for Software Supply Chain Security},
+  booktitle = {2026 IEEE International Conference on Computing (ICOCO)},
+  publisher = {IEEE},
+  year      = {2026},
+  pages     = {1--8},
+  doi       = {10.1109/ICOCO71370.2026.11792770}
+}
+
+% ---------------- Referências complementares ----------------
+
+@inproceedings{Stalnaker2024BOMs,
+  author    = {Stalnaker, Trevor and Wintersgill, Nathan and Chaparro, Oscar and Di Penta, Massimiliano and German, Daniel M. and Poshyvanyk, Denys},
+  title     = {{BOMs} Away! Inside the Minds of Stakeholders: A Comprehensive Study of Bills of Materials for Software Systems},
+  booktitle = {Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE '24)},
+  publisher = {ACM},
+  year      = {2024},
+  pages     = {1--13},
+  doi       = {10.1145/3597503.3623347}
+}
+
+@article{Nocera2025Adoption,
+  author    = {Nocera, Sabato and Romano, Simone and Di Penta, Massimiliano and Francese, Rita and Scanniello, Giuseppe},
+  title     = {On the adoption of software bill of materials in open-source software projects},
+  journal   = {Journal of Systems and Software},
+  volume    = {230},
+  pages     = {112540},
+  year      = {2025},
+  doi       = {10.1016/j.jss.2025.112540}
+}
+
+@inproceedings{ManziMuneza2025NTIA,
+  author    = {Manzi Muneza, A. Redempta and Keefe, Aidan and O'Donoghue, Eric and Izurieta, Clemente and Reinhold, Ann Marie},
+  title     = {{SBOM} Generation Tools and Formats Affect Compliance with {US} Standard},
+  booktitle = {2025 IEEE International Conference on Software Analysis, Evolution and Reengineering -- Companion (SANER-C)},
+  publisher = {IEEE},
+  year      = {2025},
+  pages     = {81--88},
+  doi       = {10.1109/SANER-C66551.2025.00019}
+}
+
+% ---------------- Normas e documentos técnicos (sem DOI) ----------------
+
+@techreport{NTIA2021,
+  author      = {{National Telecommunications and Information Administration}},
+  title       = {The Minimum Elements For a Software Bill of Materials ({SBOM})},
+  institution = {U.S. Department of Commerce},
+  year        = {2021},
+  url         = {https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom}
+}
+
+@misc{CycloneDX,
+  author       = {{Ecma International}},
+  title        = {{ECMA-424}: {CycloneDX} Bill of Materials Specification},
+  year         = {2024},
+  howpublished = {\url{https://ecma-international.org/publications-and-standards/standards/ecma-424/}}
+}
+
+@misc{SPDX,
+  author       = {{ISO/IEC}},
+  title        = {{ISO/IEC} 5962:2021 -- Information technology -- {SPDX} Specification {V2.2.1}},
+  year         = {2021},
+  howpublished = {\url{https://www.iso.org/standard/81870.html}}
+}
+
+@misc{Syft,
+  author = {{Anchore}}, title = {Syft: {CLI} tool and library for generating a Software Bill of Materials},
+  year = {2026}, howpublished = {\url{https://github.com/anchore/syft}}, note = {Versão 1.57.2}
+}
+@misc{Grype,
+  author = {{Anchore}}, title = {Grype: a vulnerability scanner for container images and filesystems},
+  year = {2026}, howpublished = {\url{https://github.com/anchore/grype}}, note = {Versão 0.122.1}
+}
+@misc{Trivy,
+  author = {{Aqua Security}}, title = {Trivy: find vulnerabilities, misconfigurations, secrets, {SBOM}},
+  year = {2026}, howpublished = {\url{https://github.com/aquasecurity/trivy}}, note = {Versão 0.77.0}
+}
+@misc{OSVScanner,
+  author = {{Google}}, title = {{OSV-Scanner}: vulnerability scanner written in {Go} which uses the data provided by https://osv.dev},
+  year = {2026}, howpublished = {\url{https://github.com/google/osv-scanner}}, note = {Versão 2.7.1}
+}

@@ -1,0 +1,75 @@
+# O SBOM enxerga o que está instalado?
+
+**Cadeia de suprimentos de software e SBOM — Projeto de Segurança da Informação (UFAPE, 2026.2)**
+
+Experimento reprodutível que compara **geradores de SBOM** (Syft e Trivy) e **scanners de vulnerabilidades** (Grype,
+Trivy e OSV-Scanner) sobre uma aplicação Node.js com **vulnerabilidades plantadas e conhecidas**, em quatro tipos de
+artefato: repositório com lockfile, ambiente instalado, repositório sem lockfile e `node_modules` sem lockfile.
+
+## Equipe
+
+| Integrante | Papel | Frente de trabalho |
+|---|---|---|
+| Paulo Cardoso | Product Owner | Artigo: introdução, trabalhos relacionados, coerência, formatação SBC |
+| Jefferson Alves | Dev | Código, SBOMs (Syft/Trivy), scripts e reprodutibilidade |
+| João Guilherme | Dev | Execução dos scanners, métricas, tabelas e gráficos |
+| Vinícius Mendes | Dev | Metodologia, ameaças à validade, referências e DOIs |
+| Sávio | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
+
+## Executar (um comando)
+
+Pré-requisitos: **Python ≥ 3.10**, **Node.js ≥ 18** e acesso à internet na primeira execução (para baixar as
+ferramentas e as bases de vulnerabilidades).
+
+```powershell
+.\run.ps1              # Windows  (use .\run.ps1 --reps 1 para uma execução rápida)
+```
+```bash
+./run.sh               # Linux / macOS / Git Bash
+```
+
+O script baixa as versões fixadas das ferramentas, instala a aplicação-alvo, constrói a verdade de referência, roda a
+PoC (108 configurações × 3 repetições) e gera figuras e tabelas. Para rodar só a PoC:
+`python poc/run_experiment.py`. Detalhes em [`docs/04_ambiente.md`](docs/04_ambiente.md).
+
+## Principais resultados
+
+Veja [`results/resumo.md`](results/resumo.md), as figuras em [`results/figures/`](results/figures/) e o artigo em
+[`artigo/`](artigo/).
+
+## Onde está cada entrega (itens 1 a 8)
+
+| Item | Entrega | Arquivo |
+|---|---|---|
+| 1 | Proposta (tema, problema, objetivo, escopo, riscos) | [`docs/01_proposta.md`](docs/01_proposta.md) |
+| 2 | 5 artigos fichados, tabela comparativa e estado da arte | [`docs/02_fichamentos_e_tabela.md`](docs/02_fichamentos_e_tabela.md) |
+| 2 | Referências BibTeX e ABNT/SBC (DOIs conferidos) | [`references/`](references/) |
+| 3 | Lacuna, perguntas, hipóteses, metodologia, modelo de ameaça, arquitetura | [`docs/03_metodologia.md`](docs/03_metodologia.md) |
+| 4 | Ambiente documentado e scripts | [`docs/04_ambiente.md`](docs/04_ambiente.md), [`scripts/`](scripts/) |
+| 5 | PoC que roda com um comando, logs | [`poc/run_experiment.py`](poc/run_experiment.py), [`logs/`](logs/) |
+| 6 | Métricas, comparação, tabelas e gráficos | [`data/processed/`](data/processed/), [`results/`](results/) |
+| 7 | Análise, discussão e ameaças à validade | [`artigo/secoes/04_resultados.tex`](artigo/secoes/04_resultados.tex) |
+| 8 | Artigo completo no modelo SBC | [`artigo/main.tex`](artigo/main.tex) |
+| — | Checklist final | [`docs/05_checklist.md`](docs/05_checklist.md) |
+
+## Estrutura
+
+```
+app/          aplicação-alvo (Express, 15 dependências diretas; lodash, minimist e jsonwebtoken vulneráveis)
+poc/          prova de conceito
+scripts/      setup_tools.py, build_ground_truth.py, make_figures.py, make_architecture.py, github/
+data/         ground_truth/, raw/ (SBOMs e saídas brutas), processed/ (métricas CSV)
+results/      figuras e resumo
+artigo/       LaTeX no modelo SBC (compile no Overleaf ou com latexmk)
+docs/         documentos de cada etapa
+references/   referências
+```
+
+## Aviso
+
+A pasta `app/` contém **dependências vulneráveis de propósito**. Ela existe só para o experimento e não deve ser
+implantada.
+
+## Licença
+
+MIT.
