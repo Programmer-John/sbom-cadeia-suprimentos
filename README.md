@@ -60,7 +60,6 @@ artigo ([`artigo/`](artigo/)).
 | 7 | Análise, discussão e ameaças à validade | [`artigo/secoes/04_resultados.tex`](artigo/secoes/04_resultados.tex) |
 | 8 | Artigo completo no modelo SBC | [`artigo/main.tex`](artigo/main.tex) |
 | — | Checklist final | [`docs/05_checklist.md`](docs/05_checklist.md) |
-| — | Roteiro dos vídeos de cada integrante | [`docs/06_roteiro_videos.md`](docs/06_roteiro_videos.md) |
 
 ## Estrutura
 
