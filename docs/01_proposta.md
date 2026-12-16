@@ -8,9 +8,9 @@
 
 | Integrante | Papel Scrum | Responsabilidade no projeto |
 |---|---|---|
-| Paulo Cardoso | Product Owner | Artigo: Introdução, Trabalhos Relacionados, coerência e formatação SBC |
+| **João Guilherme** | **Líder da equipe / Product Owner** | Artigo: Introdução, Trabalhos Relacionados, coerência e formatação SBC |
+| Paulo Cardoso | Desenvolvimento | Execução dos scanners, métricas, tabelas e gráficos |
 | Jefferson Alves | Desenvolvimento | Código, geração de SBOMs, scripts e reprodutibilidade no GitHub |
-| João Guilherme | Desenvolvimento | Execução dos scanners, métricas, tabelas e gráficos |
 | Vinícius Mendes | Desenvolvimento | Metodologia, ameaças à validade, referências e DOIs |
 | Sávio | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
 

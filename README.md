@@ -10,9 +10,9 @@ artefato: repositório com lockfile, ambiente instalado, repositório sem lockfi
 
 | Integrante | Papel | Frente de trabalho |
 |---|---|---|
-| Paulo Cardoso | Product Owner | Artigo: introdução, trabalhos relacionados, coerência, formatação SBC |
+| **João Guilherme** | **Líder da equipe / Product Owner** | Artigo: introdução, trabalhos relacionados, coerência, formatação SBC |
+| Paulo Cardoso | Dev | Execução dos scanners, métricas, tabelas e gráficos |
 | Jefferson Alves | Dev | Código, SBOMs (Syft/Trivy), scripts e reprodutibilidade |
-| João Guilherme | Dev | Execução dos scanners, métricas, tabelas e gráficos |
 | Vinícius Mendes | Dev | Metodologia, ameaças à validade, referências e DOIs |
 | Sávio | Scrum Master | Resultados, discussão, conclusão, checklist, PR, tags e envio |
 
